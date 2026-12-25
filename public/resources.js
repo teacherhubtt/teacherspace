@@ -1,7 +1,7 @@
 export const categories = [
   "All tools", "Lesson Planning", "Content Creation", "Assessment",
   "Educational Games", "Teaching Resources", "AI for Teachers",
-  "Learning Platforms", "Open Source & Offline", "Classroom Technology"
+  "Learning Platforms", "Open Source & Offline", "Classroom Technology", "Professional Development"
 ];
 
 export const resources = [
