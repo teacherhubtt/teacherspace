@@ -22,6 +22,8 @@ jobs:
           node --input-type=module --check < public/account.js
           node --input-type=module --check < public/dashboard.js
           node --input-type=module --check < public/admin.js
+          node --input-type=module --check < public/standard1.js
+          node --input-type=module --check < public/standard1-data.js
       - name: Validate Wrangler configuration and D1 migrations locally
         run: |
           npx --yes wrangler@latest d1 migrations apply teacher_hub_d1 --local --force
