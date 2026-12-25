@@ -1,0 +1,41 @@
+THE USEFUL INTERNET — MOODLE COURSE MAP
+
+Course title: __________________________________
+Course audience / level: ________________________
+Course duration: _______________________________
+Course facilitator: _____________________________
+
+WELCOME
+What should learners know before starting?
+________________________________________________
+How should they get help?
+________________________________________________
+
+MODULE / TOPIC 1
+Title: _________________________________________
+Learning objective: ____________________________
+Resource: _____________________________________
+Practice activity: ______________________________
+Assessment / evidence: __________________________
+
+MODULE / TOPIC 2
+Title: _________________________________________
+Learning objective: ____________________________
+Resource: _____________________________________
+Practice activity: ______________________________
+Assessment / evidence: __________________________
+
+MODULE / TOPIC 3
+Title: _________________________________________
+Learning objective: ____________________________
+Resource: _____________________________________
+Practice activity: ______________________________
+Assessment / evidence: __________________________
+
+COURSE QUALITY CHECK
+[ ] Learner instructions are clear
+[ ] Course works on a phone
+[ ] Links and file permissions tested
+[ ] Activities match the objectives
+[ ] Assessment criteria are visible
+[ ] Learners know how to get support

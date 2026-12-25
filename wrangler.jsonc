@@ -1,9 +1,8 @@
 {
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
   "name": "teacherspace",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-25",
-  "assets": {
-    "directory": "./public",
-    "not_found_handling": "404-page"
-  }
+  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page" },
+  "d1_databases": [{ "binding": "DB", "database_name": "teacher_hub_d1", "database_id": "4fe4c311-013a-440d-abe8-022a6ba2a675", "migrations_dir": "migrations" }]
 }

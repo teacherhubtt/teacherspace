@@ -1,0 +1,30 @@
+name: LMS branch validation
+on:
+  push:
+    branches:
+      - feature/full-lms-foundation
+  pull_request:
+    branches:
+      - main
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check Worker syntax
+        run: node --input-type=module --check < src/worker.js
+      - name: Check browser module syntax
+        run: |
+          node --input-type=module --check < public/lms.js
+          node --input-type=module --check < public/account.js
+          node --input-type=module --check < public/dashboard.js
+          node --input-type=module --check < public/admin.js
+          node --input-type=module --check < public/standard1.js
+          node --input-type=module --check < public/standard1-data.js
+      - name: Validate Wrangler configuration and D1 migrations locally
+        run: |
+          npx --yes wrangler@latest d1 migrations apply teacher_hub_d1 --local --force
+          npx --yes wrangler@latest deploy --dry-run
