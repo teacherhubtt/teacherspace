@@ -60,6 +60,7 @@ export const courses = [
         "An answer can sound confident and still be wrong, outdated or incomplete. Treat outputs as drafts that need professional review. Check important facts against reliable sources, especially curriculum requirements, assessment rules and safety guidance.",
         "AI tools differ in how they store prompts, use data and provide account controls. Read the service terms and school policy before use. Do not enter identifiable learner records, private student work or confidential school information into an unapproved tool."
       ],
+      "resources": [{"title":"UNESCO guidance on generative AI in education","url":"https://unesdoc.unesco.org/ark:/48223/pf0000386693"}],
       "task": "Choose one teaching task where AI might save preparation time and one task where human judgement must remain central.",
       "quiz": {
         "question": "What is the safest way to treat an AI-generated explanation?",
@@ -82,6 +83,7 @@ export const courses = [
         "Ask for outputs that are easy to inspect: a lesson outline, a table of misconceptions, differentiated examples or a draft rubric. State what the tool should not assume and ask it to flag uncertainty rather than invent facts.",
         "Prompting is iterative. Review the first response, identify what is missing and refine one instruction at a time. Avoid sharing personal learner data; describe a general learning need instead."
       ],
+      "resources": [{"title":"UNESCO AI competency framework for teachers","url":"https://www.unesco.org/en/articles/ai-competency-framework-teachers"}],
       "task": "Draft a prompt for a 40-minute lesson in your subject. Include grade band, learning objective, prior knowledge, available resources, accessibility needs and the format you want returned.",
       "quiz": {
         "question": "Which prompt is most likely to produce a useful classroom draft?",
@@ -104,6 +106,7 @@ export const courses = [
         "Review examples for cultural assumptions, gender stereotypes, disability representation and language level. A resource written for one country or curriculum may not match Caribbean classrooms or CSEC/CAPE requirements.",
         "For high-stakes decisions about grades, discipline, placement or learner wellbeing, do not delegate decisions to a generative AI system. Follow school policy and use accountable professional processes."
       ],
+      "resources": [{"title":"UNESCO guidance on generative AI in education","url":"https://unesdoc.unesco.org/ark:/48223/pf0000386693"}],
       "task": "Take an AI-generated paragraph or activity. Mark each factual claim for verification and identify one possible bias or local-context issue. Rewrite it for your learners.",
       "quiz": {
         "question": "What should a teacher do with an AI-generated citation?",
@@ -126,6 +129,7 @@ export const courses = [
         "Review every generated item for accuracy, curriculum alignment, reading level, accessibility and copyright or licensing implications. Do not assume that generated content is automatically free of rights issues or suitable for publication.",
         "Keep a record of significant edits and be transparent when AI assistance is relevant to the task. Make sure the final material reflects your professional judgement and your learners' context."
       ],
+      "resources": [{"title":"UNESCO AI competency framework for teachers","url":"https://www.unesco.org/en/articles/ai-competency-framework-teachers"}],
       "task": "Create one draft classroom resource with AI assistance, then annotate at least five edits you made before using it. Include the objective and how learners will use it.",
       "quiz": {
         "question": "Which step must happen before using an AI-generated worksheet?",
@@ -148,6 +152,7 @@ export const courses = [
         "Teach learners to question outputs, compare sources, protect personal information and acknowledge assistance where required. Design tasks that value process, discussion, drafts and personal application—not only polished final text.",
         "AI policy should be revisited as tools and guidance change. Include colleagues, learners and families in age-appropriate conversations and provide an alternative for learners who cannot or should not use a particular service."
       ],
+      "resources": [{"title":"UNESCO guidance on generative AI in education","url":"https://unesdoc.unesco.org/ark:/48223/pf0000386693"}],
       "task": "Write a one-page classroom AI agreement with five rules, a privacy boundary, a verification routine and an alternative for learners without access to the tool.",
       "quiz": {
         "question": "What is the strongest foundation for a classroom AI agreement?",
@@ -194,6 +199,7 @@ export const courses = [
         "A digital quiz is useful for some kinds of evidence, especially recall and selected-response practice. It is not sufficient for every skill. Practical work, extended reasoning, oral explanation and creative products may need other assessment formats.",
         "Use a balance of diagnostic checks, formative practice and summative assessment. Low-stakes checks help teachers adjust instruction while learners still have time to improve."
       ],
+      "resources": [{"title":"Moodle quiz activity documentation","url":"https://docs.moodle.org/en/Quiz_activity"}],
       "task": "Choose one learning objective and list two different forms of evidence that could show whether learners achieved it.",
       "quiz": {
         "question": "What should guide the choice of an assessment method?",
@@ -216,6 +222,7 @@ export const courses = [
         "Distractors should reflect plausible misconceptions. If every wrong answer is obviously silly, the question tells you little about understanding. Use feedback to explain why an answer is incorrect and how to think it through.",
         "Vary question formats when appropriate. Multiple choice, matching, short response, ordering and scenario-based questions can reveal different kinds of thinking. Check that the platform supports the format accessibly."
       ],
+      "resources": [{"title":"Moodle question bank documentation","url":"https://docs.moodle.org/en/Question_bank"}],
       "task": "Write three questions for one topic. Include plausible distractors and feedback for at least one common misconception.",
       "quiz": {
         "question": "What makes a distractor useful in a multiple-choice question?",
@@ -238,6 +245,7 @@ export const courses = [
         "Keep performance levels distinct and observable. For example, a science explanation might be assessed for scientific accuracy, use of evidence and clarity. Describe what each level demonstrates rather than relying only on adjectives.",
         "Share criteria before learners begin. Where suitable, invite learners to use the rubric for self-assessment or peer review. A rubric should guide improvement, not surprise learners after submission."
       ],
+      "resources": [{"title":"Moodle rubric guide","url":"https://docs.moodle.org/en/Rubrics"}],
       "task": "Create a four-criterion rubric for a classroom task. Write observable descriptors for at least three performance levels.",
       "quiz": {
         "question": "When should learners see the assessment criteria?",
@@ -260,6 +268,7 @@ export const courses = [
         "Use a manageable feedback routine: identify one strength, name one priority for improvement and suggest a next action. For large classes, whole-class feedback on common patterns can complement individual comments.",
         "Build time for learners to use feedback. A comment without an opportunity to revise or practise may have limited effect. Ask learners to explain what they changed and why."
       ],
+      "resources": [{"title":"Moodle feedback activity documentation","url":"https://docs.moodle.org/en/Feedback_activity"}],
       "task": "Write feedback on a sample response using one strength, one improvement priority and one next step. Add a short learner reflection prompt.",
       "quiz": {
         "question": "Which practice makes feedback more likely to improve learning?",
@@ -282,6 +291,7 @@ export const courses = [
         "Use more than one source of evidence. Quiz scores, submitted work, class discussion and learner reflection each show different aspects of learning. Protect assessment records and share them only with authorised people.",
         "Plan a response to the evidence: reteach a concept, offer a worked example, create an extension task or provide individual support. Assessment is most useful when it changes what happens next."
       ],
+      "resources": [{"title":"Moodle reports documentation","url":"https://docs.moodle.org/en/Reports"}],
       "task": "Design a short assessment cycle: objective, diagnostic question, practice task, rubric or success criteria, feedback routine and a teaching response to likely results.",
       "quiz": {
         "question": "What is the most useful response to a class-wide pattern of incorrect answers?",
@@ -328,6 +338,7 @@ export const courses = [
         "Open licences make permissions more predictable, but conditions matter. Some licences require attribution, some require adaptations to use the same licence, and some restrict commercial use or derivative works.",
         "Always check the licence on the specific resource. Do not assume that a search result, website or platform label applies to every image, video or document on that site."
       ],
+      "resources": [{"title":"Creative Commons licence overview","url":"https://creativecommons.org/share-your-work/cclicenses/"}],
       "task": "Find one resource you use and record whether it is free to access, openly licensed, public domain or unclear. Do not reuse it until you verify the terms.",
       "quiz": {
         "question": "A worksheet is free to download but has no reuse licence. What should you assume?",
@@ -350,6 +361,7 @@ export const courses = [
         "Search by subject, grade band, learning objective and resource type. Check the source institution, publication date, curriculum fit, accessibility and licence before selecting a resource.",
         "A repository listing is a starting point, not a quality guarantee. Preview the material and check that links, media and downloads still work."
       ],
+      "resources": [{"title":"OER Commons","url":"https://www.oercommons.org/"},{"title":"OpenStax open textbooks","url":"https://openstax.org/"}],
       "task": "Find two resources for one topic. Record the creator, source URL, publication or update date if shown, licence and one reason each resource fits your learners.",
       "quiz": {
         "question": "What should you check before selecting an item from an OER repository?",
@@ -372,6 +384,7 @@ export const courses = [
         "The licence elements combine in different ways, such as CC BY, CC BY-SA, CC BY-NC and CC BY-NC-SA. Public domain tools such as CC0 communicate a different status from a standard CC licence.",
         "When combining materials, check whether the licences are compatible. Keep attribution information with each item and do not remove notices that identify creators or licence terms."
       ],
+      "resources": [{"title":"Creative Commons licence chooser","url":"https://creativecommons.org/chooser/"}],
       "task": "Choose a Creative Commons resource. Identify its exact licence and write an attribution with title, creator, source, licence and a note about changes you make.",
       "quiz": {
         "question": "What does the SA condition in a Creative Commons licence mean?",
@@ -394,6 +407,7 @@ export const courses = [
         "Review the resource for cultural relevance, representation, accessibility and alignment with your curriculum. A high-quality resource from another country may use unfamiliar examples, units or terminology.",
         "Keep a record of what you changed. Do not imply that the original creator endorses your adaptation, and distinguish your additions from the original material."
       ],
+      "resources": [{"title":"Creative Commons FAQ","url":"https://creativecommons.org/faq/"}],
       "task": "Adapt one openly licensed resource for a Caribbean classroom. Add a local example, identify your changes and preserve the original attribution and licence conditions.",
       "quiz": {
         "question": "What is a responsible way to adapt an openly licensed lesson?",
@@ -416,6 +430,7 @@ export const courses = [
         "Use formats that are practical for your audience. A PDF may be convenient for printing, while an editable document supports adaptation. If internet access is limited, provide a manageable download and avoid unnecessarily large media files.",
         "Before publishing, test the file, check all links and confirm that you have permission for every included image, excerpt and media item. Keep an editable master copy."
       ],
+      "resources": [{"title":"Open Educational Resources at UNESCO","url":"https://www.unesco.org/en/open-educational-resources"}],
       "task": "Publish-ready one-page lesson resource: include objective, learner instructions, source credits, licence statement and an offline-friendly version.",
       "quiz": {
         "question": "Before publishing an adapted OER, what must you verify?",
@@ -462,6 +477,7 @@ export const courses = [
         "Gather information respectfully. Ask what formats and times are workable, provide private ways to explain barriers and avoid asking learners to disclose sensitive household details publicly.",
         "Design for a range of access conditions from the start. A flexible lesson can offer a live option, a downloadable or printed alternative and a way to submit work later without penalising circumstances beyond a learner's control."
       ],
+      "resources": [{"title":"Kolibri offline learning platform","url":"https://learningequality.org/kolibri/"}],
       "task": "Create an access checklist for one class: device availability, shared-device timing, connectivity, file formats, accessibility needs and a non-digital alternative.",
       "quiz": {
         "question": "Which planning assumption is most inclusive?",
@@ -484,6 +500,7 @@ export const courses = [
         "Prepare resources that can be downloaded once and used offline. Give files descriptive names and organise them in a predictable folder. If learners use phones, test the file on a small screen before sharing.",
         "Avoid requiring multiple large downloads or accounts for a single lesson. Where appropriate, provide printed copies, USB or local-network distribution through approved school processes."
       ],
+      "resources": [{"title":"Kolibri for offline-first learning","url":"https://learningequality.org/kolibri/"}],
       "task": "Convert one online-heavy lesson into a low-bandwidth pack: short text, one compressed visual, an activity and a printable or offline alternative.",
       "quiz": {
         "question": "Which option is generally more practical for learners with limited data?",
@@ -506,6 +523,7 @@ export const courses = [
         "Use locally available materials and familiar contexts. Learners can observe, measure, interview, sketch, read, solve problems or create a paper prototype without continuous internet access.",
         "Plan how feedback will reach learners. This may be a printed answer guide, a scheduled check-in, a phone call through approved channels or feedback when work is collected."
       ],
+      "resources": [{"title":"Island Class Caribbean learning resources","url":"https://islandclass.org/"}],
       "task": "Redesign one lesson so learners can complete its core learning offline and receive feedback later. Include an extension for learners who do have connectivity.",
       "quiz": {
         "question": "What makes an offline task educationally strong?",
@@ -528,6 +546,7 @@ export const courses = [
         "Use asynchronous participation where possible. A discussion prompt, short reflection or voice note can allow learners to contribute at different times. Provide an alternative for learners who cannot use the platform or upload a file.",
         "Protect privacy when learners share devices. Remind them to sign out, avoid saving passwords and keep personal work separate. Use school-approved channels for communication."
       ],
+      "resources": [{"title":"Digital Library of the Caribbean teacher resources","url":"https://www.dloc.com/teach"}],
       "task": "Create a participation plan for a week in which learners share devices. Include a flexible time window, two submission formats and a privacy reminder.",
       "quiz": {
         "question": "Which approach best supports learners sharing one household device?",
@@ -550,6 +569,7 @@ export const courses = [
         "Prepare a simple backup route: downloadable pack, printed copy, approved communication channel and a clear process for reconnecting. Keep learner data protected and avoid moving confidential information to personal accounts.",
         "Review the plan after use. Ask learners which parts were accessible, where they lost time and what alternative worked. Improve the plan based on evidence rather than assumptions."
       ],
+      "resources": [{"title":"Kolibri offline learning platform","url":"https://learningequality.org/kolibri/"}],
       "task": "Create a one-page continuity plan for a lesson: online route, offline route, low-data route, submission options, feedback method and privacy safeguards.",
       "quiz": {
         "question": "What should a continuity plan prioritise?",
