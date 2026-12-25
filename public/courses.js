@@ -42,5 +42,541 @@ export const courses = [
 {"id":"activities-and-assessment","title":"Build learning activities and check understanding","duration":"30 min","type":"COURSE DESIGN LAB","body":["A course becomes more than a file repository when learners have purposeful opportunities to practise. Moodle activities can include assignments, forums, quizzes and feedback, depending on site configuration.","Match the activity to the evidence you need. Use a forum when learners should exchange ideas, an assignment when they submit a product, and a quiz for structured practice.","Write instructions that specify the action, expected format, success criteria and where learners can get help. For graded work, explain the rubric before learners submit."],"resources":[{"title":"Moodle activities documentation","url":"https://docs.moodle.org/en/Activities"},{"title":"Moodle quiz activity guide","url":"https://docs.moodle.org/en/Quiz_activity"}],"task":"Take one topic from your course map. Add one practice activity and one assessment. Write learner-facing instructions and three success criteria for each.","quiz":{"question":"Which activity best supports learners who need to compare and discuss different viewpoints?","options":["A discussion forum with a clear prompt and participation guidance","A folder containing unrelated files","A quiz with only one recall question"],"answer":0,"explain":"A structured discussion gives learners space to explain, compare and respond to ideas."}},
 {"id":"manage-and-improve-course","title":"Manage, evaluate and improve your Moodle course","duration":"30 min","type":"COURSE QUALITY PROJECT","body":["Course management includes checking enrolments, communicating expectations, reviewing submissions and responding to learner questions. Set a predictable rhythm for announcements and feedback.","Use Moodle reports and activity completion features where enabled, but interpret data carefully. A learner opening a page does not prove they understood it; combine platform evidence with actual work and conversations.","At the end of a unit, review where learners struggled, which resources were useful and whether the course was manageable on mobile devices and available connections. Improve one thing at a time."],"resources":[{"title":"Moodle reports documentation","url":"https://docs.moodle.org/en/Reports"},{"title":"Moodle course completion guide","url":"https://docs.moodle.org/en/Course_completion"}],"task":"Create a course quality review with five checks: navigation, accessibility, workload, assessment clarity and participation. Ask a colleague to review one section and record two improvements.","quiz":{"question":"What is the best way to interpret LMS activity reports?","options":["Treat every page view as proof of learning","Use reports as one source of evidence alongside learner work and feedback","Assume learners who are not online have mastered the topic"],"answer":1,"explain":"Analytics show patterns of activity, but they do not directly measure understanding or explain every learner's circumstances."}}
  ]
+},
+{
+  "id": "ai-for-educators",
+  "title": "AI for Educators: Plan, Create and Evaluate Responsibly",
+  "category": "AI FOR TEACHERS",
+  "level": "Beginner to Intermediate",
+  "duration": "2 hours 30 minutes",
+  "lessons": [
+    {
+      "id": "ai-foundations",
+      "title": "What generative AI is—and what it is not",
+      "duration": "25 min",
+      "type": "READ + REFLECT",
+      "body": [
+        "Generative AI systems produce new text, images, audio or other outputs from patterns learned during training and the instructions they receive. They can be useful for drafting, explaining and brainstorming, but they do not understand a classroom or verify every statement.",
+        "An answer can sound confident and still be wrong, outdated or incomplete. Treat outputs as drafts that need professional review. Check important facts against reliable sources, especially curriculum requirements, assessment rules and safety guidance.",
+        "AI tools differ in how they store prompts, use data and provide account controls. Read the service terms and school policy before use. Do not enter identifiable learner records, private student work or confidential school information into an unapproved tool."
+      ],
+      "task": "Choose one teaching task where AI might save preparation time and one task where human judgement must remain central.",
+      "quiz": {
+        "question": "What is the safest way to treat an AI-generated explanation?",
+        "options": [
+          "As an authoritative source that needs no checking",
+          "As a draft to review against trusted sources and learner needs",
+          "As a replacement for the teacher"
+        ],
+        "answer": 1,
+        "explain": "AI can support drafting, but the teacher must verify accuracy, context and suitability."
+      }
+    },
+    {
+      "id": "prompt-design",
+      "title": "Write prompts that produce useful teaching drafts",
+      "duration": "30 min",
+      "type": "PROMPT WORKSHOP",
+      "body": [
+        "A useful prompt gives the system a clear role, task, context, audience, constraints and desired format. Instead of asking 'make a lesson', explain the subject, grade band, learning objective, available time and resources.",
+        "Ask for outputs that are easy to inspect: a lesson outline, a table of misconceptions, differentiated examples or a draft rubric. State what the tool should not assume and ask it to flag uncertainty rather than invent facts.",
+        "Prompting is iterative. Review the first response, identify what is missing and refine one instruction at a time. Avoid sharing personal learner data; describe a general learning need instead."
+      ],
+      "task": "Draft a prompt for a 40-minute lesson in your subject. Include grade band, learning objective, prior knowledge, available resources, accessibility needs and the format you want returned.",
+      "quiz": {
+        "question": "Which prompt is most likely to produce a useful classroom draft?",
+        "options": [
+          "Create something interesting",
+          "Act as a teaching assistant. Draft a 40-minute lesson for Form 2 science on mixtures, with one objective, a low-cost demonstration, checks for understanding and an offline alternative.",
+          "Write a perfect lesson and do not ask questions"
+        ],
+        "answer": 1,
+        "explain": "Specific context and constraints help produce an output that can be reviewed and adapted."
+      }
+    },
+    {
+      "id": "verify-ai",
+      "title": "Check accuracy, bias and age appropriateness",
+      "duration": "30 min",
+      "type": "CRITICAL REVIEW",
+      "body": [
+        "AI output can contain invented references, inaccurate explanations, stereotypes or examples that do not fit the local context. Check factual claims using trusted sources and verify that cited links and publications actually exist.",
+        "Review examples for cultural assumptions, gender stereotypes, disability representation and language level. A resource written for one country or curriculum may not match Caribbean classrooms or CSEC/CAPE requirements.",
+        "For high-stakes decisions about grades, discipline, placement or learner wellbeing, do not delegate decisions to a generative AI system. Follow school policy and use accountable professional processes."
+      ],
+      "task": "Take an AI-generated paragraph or activity. Mark each factual claim for verification and identify one possible bias or local-context issue. Rewrite it for your learners.",
+      "quiz": {
+        "question": "What should a teacher do with an AI-generated citation?",
+        "options": [
+          "Assume it is real if it looks scholarly",
+          "Open and verify the source before relying on it",
+          "Use it only if the title sounds familiar"
+        ],
+        "answer": 1,
+        "explain": "AI systems may invent citations. Open the source and verify its author, title and content."
+      }
+    },
+    {
+      "id": "ai-classroom-workflow",
+      "title": "Create teaching materials with human oversight",
+      "duration": "30 min",
+      "type": "PRACTICAL BUILD",
+      "body": [
+        "AI can help draft question banks, reading-level variations, lesson hooks, worked examples, feedback stems and parent communication. Start from your learning objective and decide what evidence of learning you want.",
+        "Review every generated item for accuracy, curriculum alignment, reading level, accessibility and copyright or licensing implications. Do not assume that generated content is automatically free of rights issues or suitable for publication.",
+        "Keep a record of significant edits and be transparent when AI assistance is relevant to the task. Make sure the final material reflects your professional judgement and your learners' context."
+      ],
+      "task": "Create one draft classroom resource with AI assistance, then annotate at least five edits you made before using it. Include the objective and how learners will use it.",
+      "quiz": {
+        "question": "Which step must happen before using an AI-generated worksheet?",
+        "options": [
+          "Check it against the learning objective, accuracy, learner level and accessibility",
+          "Publish it immediately to save time",
+          "Assume the system has checked the curriculum"
+        ],
+        "answer": 0,
+        "explain": "Teacher review is essential before classroom use."
+      }
+    },
+    {
+      "id": "ai-policy",
+      "title": "Set classroom boundaries and a responsible-use plan",
+      "duration": "35 min",
+      "type": "FINAL PROJECT",
+      "body": [
+        "A responsible AI plan should explain approved tools, age and account requirements, privacy boundaries, disclosure expectations, checking requirements and what learners may or may not submit. Follow local law, ministry guidance and school policy.",
+        "Teach learners to question outputs, compare sources, protect personal information and acknowledge assistance where required. Design tasks that value process, discussion, drafts and personal application—not only polished final text.",
+        "AI policy should be revisited as tools and guidance change. Include colleagues, learners and families in age-appropriate conversations and provide an alternative for learners who cannot or should not use a particular service."
+      ],
+      "task": "Write a one-page classroom AI agreement with five rules, a privacy boundary, a verification routine and an alternative for learners without access to the tool.",
+      "quiz": {
+        "question": "What is the strongest foundation for a classroom AI agreement?",
+        "options": [
+          "Ban every discussion of AI",
+          "Clear learning purposes, privacy safeguards, verification and transparent expectations",
+          "Allow any tool as long as it is popular"
+        ],
+        "answer": 1,
+        "explain": "Responsible use requires clear purposes, safeguards and expectations—not popularity or novelty."
+      }
+    }
+  ],
+  "summary": "Develop a thoughtful, practical approach to generative AI. Learn to plan prompts, create teaching materials, review outputs and protect learners.",
+  "outcome": "Use AI as a supervised teaching assistant while retaining professional judgement and protecting learner information.",
+  "skills": [
+    "Generative AI",
+    "Prompt design",
+    "AI literacy",
+    "Responsible use"
+  ],
+  "accent": "mint",
+  "objectives": [
+    "Explain what generative AI can and cannot reliably do.",
+    "Write prompts with context, task, audience and constraints.",
+    "Review AI outputs for accuracy, bias, accessibility and suitability.",
+    "Create a teacher resource with transparent human review."
+  ]
+},
+{
+  "id": "digital-assessment",
+  "title": "Design Better Digital Assessments and Feedback",
+  "category": "ASSESSMENT & FEEDBACK",
+  "level": "Intermediate",
+  "duration": "2 hours 20 minutes",
+  "lessons": [
+    {
+      "id": "assessment-purpose",
+      "title": "Start with the evidence of learning",
+      "duration": "25 min",
+      "type": "ASSESSMENT DESIGN",
+      "body": [
+        "Begin with the learning objective and ask what learners should know or be able to do. Then decide what evidence would demonstrate that learning: an explanation, performance, worked solution, discussion, product or decision.",
+        "A digital quiz is useful for some kinds of evidence, especially recall and selected-response practice. It is not sufficient for every skill. Practical work, extended reasoning, oral explanation and creative products may need other assessment formats.",
+        "Use a balance of diagnostic checks, formative practice and summative assessment. Low-stakes checks help teachers adjust instruction while learners still have time to improve."
+      ],
+      "task": "Choose one learning objective and list two different forms of evidence that could show whether learners achieved it.",
+      "quiz": {
+        "question": "What should guide the choice of an assessment method?",
+        "options": [
+          "The platform's most colourful feature",
+          "The learning objective and the evidence needed",
+          "The number of questions available"
+        ],
+        "answer": 1,
+        "explain": "Assessment should be selected to reveal the intended learning."
+      }
+    },
+    {
+      "id": "question-writing",
+      "title": "Write clear questions and useful distractors",
+      "duration": "30 min",
+      "type": "QUESTION WRITING LAB",
+      "body": [
+        "A strong question focuses on one important idea and uses language learners can understand. Avoid unnecessary complexity, clues in the wording and trick questions that test reading puzzles instead of the intended knowledge.",
+        "Distractors should reflect plausible misconceptions. If every wrong answer is obviously silly, the question tells you little about understanding. Use feedback to explain why an answer is incorrect and how to think it through.",
+        "Vary question formats when appropriate. Multiple choice, matching, short response, ordering and scenario-based questions can reveal different kinds of thinking. Check that the platform supports the format accessibly."
+      ],
+      "task": "Write three questions for one topic. Include plausible distractors and feedback for at least one common misconception.",
+      "quiz": {
+        "question": "What makes a distractor useful in a multiple-choice question?",
+        "options": [
+          "It is obviously ridiculous",
+          "It reflects a plausible misconception related to the learning objective",
+          "It is longer than the correct answer"
+        ],
+        "answer": 1,
+        "explain": "Plausible distractors can reveal misunderstandings that need teaching attention."
+      }
+    },
+    {
+      "id": "rubrics",
+      "title": "Build transparent rubrics and success criteria",
+      "duration": "25 min",
+      "type": "RUBRIC WORKSHOP",
+      "body": [
+        "A rubric describes what quality looks like. Use criteria that connect directly to the task and learning objective. Avoid vague labels such as 'good effort' unless they are clearly defined.",
+        "Keep performance levels distinct and observable. For example, a science explanation might be assessed for scientific accuracy, use of evidence and clarity. Describe what each level demonstrates rather than relying only on adjectives.",
+        "Share criteria before learners begin. Where suitable, invite learners to use the rubric for self-assessment or peer review. A rubric should guide improvement, not surprise learners after submission."
+      ],
+      "task": "Create a four-criterion rubric for a classroom task. Write observable descriptors for at least three performance levels.",
+      "quiz": {
+        "question": "When should learners see the assessment criteria?",
+        "options": [
+          "Only after the teacher has graded the work",
+          "Before they begin, so expectations are clear",
+          "Only if they ask"
+        ],
+        "answer": 1,
+        "explain": "Sharing criteria in advance supports clarity and helps learners plan their work."
+      }
+    },
+    {
+      "id": "feedback-loop",
+      "title": "Give feedback learners can act on",
+      "duration": "30 min",
+      "type": "FEEDBACK PRACTICE",
+      "body": [
+        "Effective feedback is timely, specific and connected to the success criteria. It should help learners understand the gap between their current work and the intended outcome.",
+        "Use a manageable feedback routine: identify one strength, name one priority for improvement and suggest a next action. For large classes, whole-class feedback on common patterns can complement individual comments.",
+        "Build time for learners to use feedback. A comment without an opportunity to revise or practise may have limited effect. Ask learners to explain what they changed and why."
+      ],
+      "task": "Write feedback on a sample response using one strength, one improvement priority and one next step. Add a short learner reflection prompt.",
+      "quiz": {
+        "question": "Which practice makes feedback more likely to improve learning?",
+        "options": [
+          "Give comments but move immediately to a new topic",
+          "Provide time for learners to act on feedback and revise",
+          "Focus only on the final score"
+        ],
+        "answer": 1,
+        "explain": "Learners need an opportunity to use feedback and improve their work."
+      }
+    },
+    {
+      "id": "assessment-cycle",
+      "title": "Use assessment results to plan next steps",
+      "duration": "30 min",
+      "type": "FINAL PROJECT",
+      "body": [
+        "Digital results can reveal patterns: a question many learners missed, a misconception shared across a class or a learner who may need a different explanation. Check the question itself before assuming the result is only a learner problem.",
+        "Use more than one source of evidence. Quiz scores, submitted work, class discussion and learner reflection each show different aspects of learning. Protect assessment records and share them only with authorised people.",
+        "Plan a response to the evidence: reteach a concept, offer a worked example, create an extension task or provide individual support. Assessment is most useful when it changes what happens next."
+      ],
+      "task": "Design a short assessment cycle: objective, diagnostic question, practice task, rubric or success criteria, feedback routine and a teaching response to likely results.",
+      "quiz": {
+        "question": "What is the most useful response to a class-wide pattern of incorrect answers?",
+        "options": [
+          "Assume the class did not study",
+          "Review the question and reteach the underlying misconception with another example",
+          "Remove the topic from the course"
+        ],
+        "answer": 1,
+        "explain": "A shared error can reveal a teaching or question-design issue that needs a targeted response."
+      }
+    }
+  ],
+  "summary": "Build assessment activities that reveal learner thinking, provide timely feedback and support improvement—not just collect scores.",
+  "outcome": "Design a balanced digital assessment sequence with clear criteria and actionable feedback.",
+  "skills": [
+    "Formative assessment",
+    "Rubrics",
+    "Feedback",
+    "Digital quizzes"
+  ],
+  "accent": "peach",
+  "objectives": [
+    "Match assessment methods to intended learning evidence.",
+    "Write clear questions and meaningful distractors.",
+    "Build transparent rubrics and feedback.",
+    "Use results ethically to plan next teaching steps."
+  ]
+},
+{
+  "id": "open-educational-resources",
+  "title": "Open Educational Resources: Find, Adapt and Share",
+  "category": "FREE & OPEN LEARNING",
+  "level": "Beginner to Intermediate",
+  "duration": "2 hours 15 minutes",
+  "lessons": [
+    {
+      "id": "free-vs-open",
+      "title": "Understand free access, copyright and OER",
+      "duration": "25 min",
+      "type": "FOUNDATIONS",
+      "body": [
+        "A resource can be free to view without being free to copy, adapt or redistribute. Open Educational Resources are teaching, learning and research materials that are in the public domain or released under an open licence that permits specified uses.",
+        "Open licences make permissions more predictable, but conditions matter. Some licences require attribution, some require adaptations to use the same licence, and some restrict commercial use or derivative works.",
+        "Always check the licence on the specific resource. Do not assume that a search result, website or platform label applies to every image, video or document on that site."
+      ],
+      "task": "Find one resource you use and record whether it is free to access, openly licensed, public domain or unclear. Do not reuse it until you verify the terms.",
+      "quiz": {
+        "question": "A worksheet is free to download but has no reuse licence. What should you assume?",
+        "options": [
+          "You may freely modify and republish it",
+          "It remains protected by copyright unless permission or an exception applies",
+          "Credit alone gives you every reuse right"
+        ],
+        "answer": 1,
+        "explain": "Free access does not automatically grant permission to adapt or republish."
+      }
+    },
+    {
+      "id": "find-oer",
+      "title": "Search trusted open resource libraries",
+      "duration": "25 min",
+      "type": "RESOURCE DISCOVERY",
+      "body": [
+        "Start with repositories that identify sources and licences. Examples include OpenStax for openly licensed textbooks, OER Commons for teaching materials, PhET for interactive simulations and the Digital Library of the Caribbean for regional primary sources and teaching resources.",
+        "Search by subject, grade band, learning objective and resource type. Check the source institution, publication date, curriculum fit, accessibility and licence before selecting a resource.",
+        "A repository listing is a starting point, not a quality guarantee. Preview the material and check that links, media and downloads still work."
+      ],
+      "task": "Find two resources for one topic. Record the creator, source URL, publication or update date if shown, licence and one reason each resource fits your learners.",
+      "quiz": {
+        "question": "What should you check before selecting an item from an OER repository?",
+        "options": [
+          "Only the thumbnail image",
+          "Source, licence, accuracy, accessibility and curriculum fit",
+          "Whether the title contains the word free"
+        ],
+        "answer": 1,
+        "explain": "Repository search helps discovery, but each resource still needs review."
+      }
+    },
+    {
+      "id": "creative-commons",
+      "title": "Read and apply Creative Commons licences",
+      "duration": "30 min",
+      "type": "LICENCE WORKSHOP",
+      "body": [
+        "Creative Commons licences combine conditions. BY requires attribution. SA requires adaptations to be shared under the same or a compatible licence. NC limits uses to non-commercial purposes. ND does not allow sharing adapted material under the licence.",
+        "The licence elements combine in different ways, such as CC BY, CC BY-SA, CC BY-NC and CC BY-NC-SA. Public domain tools such as CC0 communicate a different status from a standard CC licence.",
+        "When combining materials, check whether the licences are compatible. Keep attribution information with each item and do not remove notices that identify creators or licence terms."
+      ],
+      "task": "Choose a Creative Commons resource. Identify its exact licence and write an attribution with title, creator, source, licence and a note about changes you make.",
+      "quiz": {
+        "question": "What does the SA condition in a Creative Commons licence mean?",
+        "options": [
+          "The resource cannot be adapted",
+          "Adaptations must be shared under the same or a compatible licence",
+          "Attribution is optional"
+        ],
+        "answer": 1,
+        "explain": "ShareAlike requires adaptations to be distributed under the same or a compatible licence."
+      }
+    },
+    {
+      "id": "adapt-oer",
+      "title": "Adapt resources for your curriculum and context",
+      "duration": "25 min",
+      "type": "ADAPTATION LAB",
+      "body": [
+        "Adaptation can include simplifying language, adding local examples, translating, changing formats or combining compatible openly licensed materials. Make sure the licence permits the change you plan to make.",
+        "Review the resource for cultural relevance, representation, accessibility and alignment with your curriculum. A high-quality resource from another country may use unfamiliar examples, units or terminology.",
+        "Keep a record of what you changed. Do not imply that the original creator endorses your adaptation, and distinguish your additions from the original material."
+      ],
+      "task": "Adapt one openly licensed resource for a Caribbean classroom. Add a local example, identify your changes and preserve the original attribution and licence conditions.",
+      "quiz": {
+        "question": "What is a responsible way to adapt an openly licensed lesson?",
+        "options": [
+          "Remove the creator's name and licence",
+          "Check the licence, make useful contextual changes and clearly attribute the original",
+          "Assume every open licence allows every possible use"
+        ],
+        "answer": 1,
+        "explain": "Adaptation must follow the specific licence and preserve attribution requirements."
+      }
+    },
+    {
+      "id": "publish-oer",
+      "title": "Publish and share your teaching resource",
+      "duration": "30 min",
+      "type": "FINAL PROJECT",
+      "body": [
+        "When you share an adapted resource, include a clear title, intended audience, subject, learning objective, accessibility notes and source attributions. State the licence for your own contributions and make clear which third-party components have different terms.",
+        "Use formats that are practical for your audience. A PDF may be convenient for printing, while an editable document supports adaptation. If internet access is limited, provide a manageable download and avoid unnecessarily large media files.",
+        "Before publishing, test the file, check all links and confirm that you have permission for every included image, excerpt and media item. Keep an editable master copy."
+      ],
+      "task": "Publish-ready one-page lesson resource: include objective, learner instructions, source credits, licence statement and an offline-friendly version.",
+      "quiz": {
+        "question": "Before publishing an adapted OER, what must you verify?",
+        "options": [
+          "That every included component can be shared under the permissions you state",
+          "That the file uses the largest images possible",
+          "That all original credits are removed"
+        ],
+        "answer": 0,
+        "explain": "Every component must be cleared for sharing, and the licence statement must accurately reflect the material."
+      }
+    }
+  ],
+  "summary": "Find high-quality free and openly licensed teaching materials, understand reuse permissions and adapt resources responsibly for your learners.",
+  "outcome": "Create an adapted teaching resource with correct attribution and a clear reuse licence.",
+  "skills": [
+    "OER",
+    "Creative Commons",
+    "Copyright",
+    "Resource curation"
+  ],
+  "accent": "blue",
+  "objectives": [
+    "Distinguish free access from open licensing.",
+    "Find resources in trusted OER repositories.",
+    "Interpret common Creative Commons licences.",
+    "Adapt and attribute resources responsibly."
+  ]
+},
+{
+  "id": "low-bandwidth-teaching",
+  "title": "Teaching Well with Limited Internet and Shared Devices",
+  "category": "CARIBBEAN CLASSROOMS",
+  "level": "All levels",
+  "duration": "2 hours 20 minutes",
+  "lessons": [
+    {
+      "id": "access-audit",
+      "title": "Understand your learners' access conditions",
+      "duration": "25 min",
+      "type": "CLASSROOM AUDIT",
+      "body": [
+        "Do not assume every learner has a personal device, reliable data, a quiet study space or uninterrupted electricity. Access can vary from week to week and within the same household.",
+        "Gather information respectfully. Ask what formats and times are workable, provide private ways to explain barriers and avoid asking learners to disclose sensitive household details publicly.",
+        "Design for a range of access conditions from the start. A flexible lesson can offer a live option, a downloadable or printed alternative and a way to submit work later without penalising circumstances beyond a learner's control."
+      ],
+      "task": "Create an access checklist for one class: device availability, shared-device timing, connectivity, file formats, accessibility needs and a non-digital alternative.",
+      "quiz": {
+        "question": "Which planning assumption is most inclusive?",
+        "options": [
+          "Every learner can join a live video lesson",
+          "Learners may have different devices, data access and schedules",
+          "A learner without a camera cannot participate"
+        ],
+        "answer": 1,
+        "explain": "Plan around varied access rather than assuming identical conditions."
+      }
+    },
+    {
+      "id": "lightweight-materials",
+      "title": "Create lightweight and offline-ready materials",
+      "duration": "30 min",
+      "type": "RESOURCE DESIGN",
+      "body": [
+        "Text documents, compressed images and short audio clips can be easier to access than long high-resolution videos. Use media only when it adds learning value and provide a text summary or transcript.",
+        "Prepare resources that can be downloaded once and used offline. Give files descriptive names and organise them in a predictable folder. If learners use phones, test the file on a small screen before sharing.",
+        "Avoid requiring multiple large downloads or accounts for a single lesson. Where appropriate, provide printed copies, USB or local-network distribution through approved school processes."
+      ],
+      "task": "Convert one online-heavy lesson into a low-bandwidth pack: short text, one compressed visual, an activity and a printable or offline alternative.",
+      "quiz": {
+        "question": "Which option is generally more practical for learners with limited data?",
+        "options": [
+          "A required 90-minute HD video",
+          "A concise downloadable guide with a small optional video and transcript",
+          "A lesson that requires five new accounts"
+        ],
+        "answer": 1,
+        "explain": "A lightweight resource with an optional media enhancement reduces data and access barriers."
+      }
+    },
+    {
+      "id": "offline-learning",
+      "title": "Design meaningful offline learning activities",
+      "duration": "25 min",
+      "type": "OFFLINE LESSON DESIGN",
+      "body": [
+        "Offline learning should not be a lesser version of the lesson. Provide a clear objective, worked example, task, success criteria and a route for learners to ask questions or submit evidence when they reconnect.",
+        "Use locally available materials and familiar contexts. Learners can observe, measure, interview, sketch, read, solve problems or create a paper prototype without continuous internet access.",
+        "Plan how feedback will reach learners. This may be a printed answer guide, a scheduled check-in, a phone call through approved channels or feedback when work is collected."
+      ],
+      "task": "Redesign one lesson so learners can complete its core learning offline and receive feedback later. Include an extension for learners who do have connectivity.",
+      "quiz": {
+        "question": "What makes an offline task educationally strong?",
+        "options": [
+          "It is simply extra homework with no guidance",
+          "It has a clear objective, structured task, success criteria and feedback route",
+          "It removes all assessment"
+        ],
+        "answer": 1,
+        "explain": "Offline lessons still need structure, evidence of learning and feedback."
+      }
+    },
+    {
+      "id": "flexible-participation",
+      "title": "Support participation across shared devices",
+      "duration": "30 min",
+      "type": "PARTICIPATION DESIGN",
+      "body": [
+        "When devices are shared, avoid deadlines that assume continuous access. Offer a reasonable submission window and make clear which activities can be completed on paper or collaboratively.",
+        "Use asynchronous participation where possible. A discussion prompt, short reflection or voice note can allow learners to contribute at different times. Provide an alternative for learners who cannot use the platform or upload a file.",
+        "Protect privacy when learners share devices. Remind them to sign out, avoid saving passwords and keep personal work separate. Use school-approved channels for communication."
+      ],
+      "task": "Create a participation plan for a week in which learners share devices. Include a flexible time window, two submission formats and a privacy reminder.",
+      "quiz": {
+        "question": "Which approach best supports learners sharing one household device?",
+        "options": [
+          "Require everyone to attend the same live session",
+          "Provide an asynchronous option and a reasonable submission window",
+          "Mark learners absent if they cannot upload immediately"
+        ],
+        "answer": 1,
+        "explain": "Flexible asynchronous participation helps learners work around shared-device schedules."
+      }
+    },
+    {
+      "id": "continuity-plan",
+      "title": "Build a resilient blended-learning continuity plan",
+      "duration": "30 min",
+      "type": "FINAL PROJECT",
+      "body": [
+        "A continuity plan identifies the essential learning goal, the minimum materials learners need, how instructions will reach them and how they can show their learning if the platform is unavailable.",
+        "Prepare a simple backup route: downloadable pack, printed copy, approved communication channel and a clear process for reconnecting. Keep learner data protected and avoid moving confidential information to personal accounts.",
+        "Review the plan after use. Ask learners which parts were accessible, where they lost time and what alternative worked. Improve the plan based on evidence rather than assumptions."
+      ],
+      "task": "Create a one-page continuity plan for a lesson: online route, offline route, low-data route, submission options, feedback method and privacy safeguards.",
+      "quiz": {
+        "question": "What should a continuity plan prioritise?",
+        "options": [
+          "Keeping every digital feature available",
+          "Protecting the essential learning goal and providing realistic alternative routes",
+          "Making learners responsible for solving every access problem"
+        ],
+        "answer": 1,
+        "explain": "A resilient plan preserves the learning goal while offering practical routes through disruption."
+      }
+    }
+  ],
+  "summary": "Plan inclusive learning experiences for classrooms where connectivity, data, devices and electricity may be limited or shared.",
+  "outcome": "Design a resilient lesson that works online, offline and across different device situations.",
+  "skills": [
+    "Low bandwidth",
+    "Offline learning",
+    "Inclusive design",
+    "Caribbean teaching"
+  ],
+  "accent": "lavender",
+  "objectives": [
+    "Audit real classroom access constraints without stigma.",
+    "Prepare lightweight and offline learning materials.",
+    "Design flexible participation and feedback routines.",
+    "Create a continuity plan for disrupted connectivity."
+  ]
 }
 ];
