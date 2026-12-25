@@ -59,3 +59,10 @@
 .hub-footer a{color:#a6dacf}
 @media(max-width:760px){.hub-hero{padding:62px 22px}.hub-hero-inner{grid-template-columns:1fr;gap:15px}.hub-hero-art{min-height:200px}.hub-orbit{width:190px;height:190px}.hub-orbit-inner{width:140px;height:140px;font-size:38px}.hub-page{padding:58px 21px 70px}.hub-section-head,.learning-preview-head{align-items:flex-start;flex-direction:column}.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.hub-card{padding:17px;min-height:245px}.learning-preview{padding:62px 21px}.learning-preview-grid{grid-template-columns:1fr}.open-source-band{padding:62px 22px;flex-direction:column;align-items:flex-start}.open-source-orbit{width:180px;height:180px;flex-basis:180px;align-self:center}.hub-callout{padding:24px;align-items:flex-start;flex-direction:column}.hub-footer{flex-wrap:wrap}}
 @media(max-width:420px){.hub-grid{grid-template-columns:1fr}.hub-hero h1{letter-spacing:-3px}}
+
+.dialog-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:23px}
+.dialog-actions .dialog-visit{margin-top:0}
+.button-outline{border:1px solid #d5ded8;background:transparent;color:var(--navy)}
+.button-outline:hover{background:#eaf1ec}
+.dialog-video{display:inline-block;margin-top:12px}
+.hub-card[hidden]{display:none!important}
