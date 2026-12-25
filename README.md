@@ -25,7 +25,7 @@ Then open http://localhost:8000.
 
 This repository is configured for **Cloudflare Workers Static Assets** (the current recommended approach for new static sites), not Cloudflare Pages.
 
-The `wrangler.jsonc` file tells Wrangler to deploy the repository root as static assets and to serve the custom `404.html` page for missing URLs.
+The `wrangler.jsonc` file tells Wrangler to deploy only the `public/` directory as static assets and to serve the custom `404.html` page for missing URLs. Keeping public files in this dedicated directory prevents repository metadata, configuration and source-control files from being uploaded as website assets.
 
 When connecting this repository in Cloudflare Workers Builds, use:
 
@@ -36,19 +36,20 @@ When connecting this repository in Cloudflare Workers Builds, use:
 - Deploy command: `npx wrangler deploy`
 - Preview builds: enable if desired; pull-request previews are useful for checking changes
 
-Do not add a separate build output directory in the dashboard. The static asset directory is defined in `wrangler.jsonc` as `.`.
+Do not add a separate build output directory in the dashboard. The static asset directory is defined in `wrangler.jsonc` as `./public`.
 
 Every push to `main` triggers a production deployment after the Git integration is connected. Preview branches can be used to review changes before merging.
 
 ## Project structure
 
-- `index.html` — page structure and content
-- `styles.css` — responsive design system and visual styling
-- `app.js` — search, category filters, mobile navigation and resource details
-- `resources.js` — editable directory content
+- `public/index.html` — page structure and content
+- `public/styles.css` — responsive design system and visual styling
+- `public/app.js` — search, category filters, mobile navigation and resource details
+- `public/resources.js` — editable directory content
+- `public/favicon.svg` — site icon
+- `public/404.html` — branded not-found page
+- `public/_headers` — security and content policy headers
 - `wrangler.jsonc` — Cloudflare Workers Static Assets configuration
-- `404.html` — branded not-found page
-- `_headers` — security and content policy headers
 
 ## Editorial notes
 
