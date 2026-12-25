@@ -62,3 +62,23 @@ Resource descriptions are concise starting points, not endorsements. Providers m
 3. Add a submission workflow with moderation.
 4. Add analytics only if needed, with an appropriate privacy notice.
 5. Add search-engine metadata and social preview artwork before launch.
+
+## Current website experience
+
+The public site now includes:
+- **Home and searchable directory** — a growing free-first catalogue of teaching tools and classroom resources.
+- **Learn & tutorials** (public/learn.html) — beginner-to-advanced learning pathways, official documentation, video tutorial libraries and professional learning links.
+- **Free & open source** (public/open-source.html) — software discovery with licensing and setup caveats, including offline-capable tools.
+- **Caribbean educator hub** (public/caribbean.html) — regional learning resources, CXC links, Caribbean primary sources and local teaching materials.
+- **Structured catalogue** (public/resources.js) — descriptions, classroom uses, audiences, pricing, licensing, access notes and tutorial links where available.
+
+The directory distinguishes free access from open-source software and openly licensed learning content. Licence, pricing, hosting and reuse terms can vary by product and individual resource; educators should verify current terms with the provider before adopting or redistributing materials.
+
+## Content and editorial standards
+
+- Prefer free and low-cost options, with particular attention to open-source and offline-capable tools.
+- Link to official tutorials and provider documentation where possible; clearly identify curated third-party video resources.
+- Explain setup requirements: a free software licence does not necessarily mean free hosting, devices, connectivity or technical support.
+- Do not describe a product as open source solely because it is free to use.
+- Review pricing, licensing, accessibility, privacy and regional relevance before featuring tools.
+- Treat Caribbean curriculum and examination materials as changeable; link back to the issuing organisation for current information.
