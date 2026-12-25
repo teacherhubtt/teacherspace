@@ -73,3 +73,11 @@
 .ministry-resource{display:inline-block;padding:12px 15px;background:#e7f2ee;border-radius:11px;color:#237866;font-size:12px;font-weight:900;text-decoration:none}
 .ministry-resource:hover{text-decoration:underline}
 @media(max-width:650px){.interactive-lab{padding:16px}.phrase-cards,.rhythm-pads,.lab-choice-grid{grid-template-columns:1fr}.counter-play{gap:7px}.counter-play>div{min-width:78px;padding:10px}.media-video{padding:15px}.subject-thumb{height:130px}}
+
+
+.lesson-scene{display:flex;align-items:center;gap:18px;margin:-8px 0 22px;padding:17px 20px;border-radius:16px;background:linear-gradient(110deg,#fff3d7,#e6f4ed);border:1px solid #e8e9d9}
+.lesson-scene>span{display:grid;place-items:center;flex:0 0 72px;height:72px;border-radius:20px;background:#fff;font-size:42px;box-shadow:0 5px 14px #172d4510}
+.lesson-scene strong,.lesson-scene small{display:block}
+.lesson-scene strong{font:800 18px var(--display);color:#24465b}
+.lesson-scene small{margin-top:4px;color:#718092;font-size:11px;font-weight:800}
+@media(max-width:520px){.lesson-scene{gap:12px;padding:13px}.lesson-scene>span{flex-basis:58px;height:58px;font-size:34px}.lesson-scene strong{font-size:15px}}
