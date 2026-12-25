@@ -90,7 +90,7 @@ The `feature/full-lms-foundation` branch contains the first D1-backed LMS founda
 - Worker API routes for account registration, sign-in, sign-out, current-user lookup, published course listing, enrolments, lesson progress and administrator overview.
 - Passwords are derived with PBKDF2-SHA-256; session tokens are stored as SHA-256 hashes and delivered in HttpOnly, SameSite cookies.
 - Learner account and dashboard pages.
-- D1 migrations for the LMS data model, four courses, twenty lessons and server-graded knowledge checks.
+- D1 migrations for the LMS data model, eight courses, forty lessons and server-graded knowledge checks.
 - Expanded five-lesson pathways for Digital Confidence, H5P authoring, OBS video creation and Moodle course design.
 - Practical lesson projects, course outcomes, learning objectives and official reference guides.
 - Course progress and quiz attempts are designed to persist against the learner account through the Worker API.
@@ -101,4 +101,4 @@ The `feature/full-lms-foundation` branch contains the first D1-backed LMS founda
 2. Set the Worker variable `ADMIN_EMAILS` to the exact email address(es) that should receive administrator access. Do not leave the example placeholder in production.
 3. Test registration, sign-in, sign-out, course enrolment and progress APIs against a preview deployment before merging to `main`.
 
-This is an initial backend foundation, not yet a feature-complete LMS. Password reset, email verification, rate limiting, instructor/course-authoring workflows, certificates, assignment workflows, discussions, moderation, richer analytics and comprehensive security testing remain to be implemented. The course catalogue is still authored as version-controlled content; it is not yet an instructor-facing course builder. The expanded course migration must be applied to the remote D1 database before the updated curriculum is released.
+This is an initial backend foundation, not yet a feature-complete LMS. Password reset, email verification, rate limiting, instructor/course-authoring workflows, certificates, assignment workflows, discussions, moderation, richer analytics and comprehensive security testing remain to be implemented. The course catalogue is still authored as version-controlled content; it is not yet an instructor-facing course builder. The expanded course migrations (`0004_expand_course_curriculum.sql` and `0005_seed_additional_teacher_courses.sql`) must be applied to the remote D1 database before the updated curriculum is released.
