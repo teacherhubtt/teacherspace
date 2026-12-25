@@ -133,3 +133,56 @@ nav.addEventListener("click", event => {
 document.querySelector("#year").textContent = new Date().getFullYear();
 renderFilters();
 render();
+
+// Progressive reveal, scroll polish and gentle hero depth.
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const revealTargets = [
+  ".search-heading",".search-box",".filter-row",".results-meta",".resource-grid",".directory-foot",
+  ".categories-heading",".category-grid",".caribbean-content > .section-kicker",".caribbean-layout",
+  ".island-links",".caribbean-footnote",".manifesto-mark",".manifesto-main",".manifesto-aside",
+  ".closing-cta > div",".closing-cta > .button"
+];
+if (!reduceMotion && "IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      revealObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+  revealTargets.forEach(selector => document.querySelectorAll(selector).forEach((element,index) => {
+    element.classList.add("reveal");
+    element.style.setProperty("--reveal-delay", `${Math.min(index,5)*75}ms`);
+    revealObserver.observe(element);
+  }));
+}
+const header = document.querySelector(".site-header");
+let scrollTicking = false;
+const updateScrollEffects = () => {
+  const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+  document.documentElement.style.setProperty("--scroll-progress", `${progress}%`);
+  header.classList.toggle("is-scrolled", window.scrollY > 12);
+  scrollTicking = false;
+};
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) {
+    window.requestAnimationFrame(updateScrollEffects);
+    scrollTicking = true;
+  }
+}, { passive: true });
+updateScrollEffects();
+if (!reduceMotion && window.matchMedia("(pointer:fine)").matches) {
+  const heroArt = document.querySelector(".hero-art");
+  heroArt.addEventListener("pointermove", event => {
+    const bounds = heroArt.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - .5;
+    const y = (event.clientY - bounds.top) / bounds.height - .5;
+    heroArt.style.setProperty("--pointer-x", `${x * 9}px`);
+    heroArt.style.setProperty("--pointer-y", `${y * 9}px`);
+  });
+  heroArt.addEventListener("pointerleave", () => {
+    heroArt.style.setProperty("--pointer-x", "0px");
+    heroArt.style.setProperty("--pointer-y", "0px");
+  });
+}
