@@ -1,6 +1,6 @@
 -- Expand each initial course from three to five lessons and add server-graded checks.
 PRAGMA foreign_keys = ON;
-INSERT OR IGNORE INTO lessons(id,module_id,title,lesson_type,content_json,estimated_minutes,position) VALUES('digital-workflow','digital-confidence-module','Build a reliable digital teaching workflow','guided','{}',25,4);
+INSERT OR IGNORE INTO lessons(id,module_id,title,lesson_type,content_json,estimated_minutes,position) VALUES('digital-workflow','digital-confidence-module','Build a reliable digital teaching workflow','reading','{}',25,4);
 INSERT OR IGNORE INTO quizzes(id,lesson_id,title,pass_percent) VALUES('quiz_digital-workflow','digital-workflow','Lesson knowledge check',70);
 INSERT OR IGNORE INTO quiz_questions(id,quiz_id,question_type,prompt,explanation,points,position) VALUES('q_digital-workflow','quiz_digital-workflow','single_select','What is the strongest reason to use a consistent digital workflow?','A consistent workflow improves organisation, but backups and good security habits are still needed.',1,1);
 INSERT OR IGNORE INTO quiz_options(id,question_id,option_text,is_correct,position) VALUES('opt_digital-workflow_1','q_digital-workflow','It guarantees every tool will work perfectly',0,1);
