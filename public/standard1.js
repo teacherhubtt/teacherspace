@@ -8,9 +8,8 @@ const completed=id=>progress[id]||[];
 const totalLessons=standard1Subjects.reduce((n,s)=>n+s.lessons.length,0);
 const videos=[
 {match:/simple machines|lever|pulley/i,id:"Xg8IBqylnRw",title:"Science Standard 1: Simple Machines",source:"Ministry of Education Trinidad and Tobago",official:true},
-{match:/pattern/i,id:"Js45cR_7wFE",title:"Discover and continue patterns",source:"Scratch Garden"},
+{match:/pattern/i,id:"Js45cR_7wFE",title:"Look for repeating patterns",source:"Scratch Garden"},
 {match:/plant|living things/i,id:"9bFU_wJgvBI",title:"Roots, stems, leaves and flowers",source:"Educational plant science song"},
-{match:/addition|count, group|number/i,id:"RdzCXBgB-9s",title:"Primary mathematics: counting and number ideas",source:"Scratch Garden"}
 ];
 $("#lesson-count").textContent=totalLessons;
 function updateProgress(){const done=standard1Subjects.reduce((n,s)=>n+s.lessons.filter(l=>completed(s.id).includes(l.id)).length,0);$("#total-stars").textContent=done;$("#total-progress-bar").value=Math.round(done/totalLessons*100);$("#total-progress-text").textContent=done+" of "+totalLessons+" lessons completed";}
