@@ -82,3 +82,20 @@ The directory distinguishes free access from open-source software and openly lic
 - Do not describe a product as open source solely because it is free to use.
 - Review pricing, licensing, accessibility, privacy and regional relevance before featuring tools.
 - Treat Caribbean curriculum and examination materials as changeable; link back to the issuing organisation for current information.
+
+
+## Full LMS foundation (feature branch)
+
+The `feature/full-lms-foundation` branch contains the first D1-backed LMS foundation:
+- Worker API routes for account registration, sign-in, sign-out, current-user lookup, published course listing, enrolments, lesson progress and administrator overview.
+- Passwords are derived with PBKDF2-SHA-256; session tokens are stored as SHA-256 hashes and delivered in HttpOnly, SameSite cookies.
+- Learner account and dashboard pages.
+- D1 migrations for the LMS data model and initial course/module/lesson catalogue.
+
+### Before testing or deploying this branch
+
+1. Review and apply the D1 migrations to the remote database: `npx wrangler d1 migrations list teacher_hub_d1 --remote`, then `npx wrangler d1 migrations apply teacher_hub_d1 --remote`.
+2. Set the Worker variable `ADMIN_EMAILS` to the exact email address(es) that should receive administrator access. Do not leave the example placeholder in production.
+3. Test registration, sign-in, sign-out, course enrolment and progress APIs against a preview deployment before merging to `main`.
+
+This is an initial backend foundation, not yet a feature-complete LMS. Password reset, email verification, rate limiting, instructor/course-authoring workflows, server-side quiz grading, certificates, assignments, discussions, moderation, richer analytics and comprehensive security testing remain to be implemented. The original lesson player still uses its existing local browser progress until the next integration phase is completed.
