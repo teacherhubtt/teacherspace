@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b3f">
+  <meta name="description" content="A thoughtfully curated directory of digital tools, teaching resources and fresh ideas for educators everywhere, with a special focus on the Caribbean.">
+  <meta property="og:title" content="The Useful Internet — Discover better tools. Teach smarter.">
+  <meta property="og:description" content="A better starting point for your next great lesson. Explore practical tools and resources for educators.">
+  <meta property="og:type" content="website">
+  <title>The Useful Internet — Discover better tools. Teach smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="The Useful Internet home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-name">the useful <b>internet</b><small>GOOD TOOLS. BETTER TEACHING.</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#explore">Explore tools</a>
+        <a href="#categories">Categories</a>
+        <a href="#caribbean">Caribbean educators</a>
+        <a href="#about">Our mission</a>
+        <a class="nav-submit" href="mailto:hello@theusefulinternet.org?subject=Suggest%20a%20resource">Suggest a tool <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> THE EDUCATOR'S SHORTCUT TO SOMETHING USEFUL</div>
+          <h1>Make room for<br> <em>great teaching.</em></h1>
+          <p class="hero-lede">Less time hunting. More time inspiring. Discover hand-picked digital tools and resources that make teaching a little easier — and learning a lot more interesting.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#explore">Explore the directory <span>↗</span></a>
+            <a class="text-link hero-secondary" href="#caribbean">Made with the Caribbean in mind <span>→</span></a>
+          </div>
+          <div class="hero-note"><span class="note-stars">✳</span> Practical finds for curious educators, wherever you teach.</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a curated collection of teaching resources">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="art-sticker sticker-top"><span>GOOD<br>IDEAS</span><b>✳</b></div>
+          <div class="art-card art-card-main">
+            <div class="art-card-top"><span class="tiny-pill">YOUR NEXT GREAT FIND</span><span class="art-dots">•••</span></div>
+            <div class="art-symbol">✳</div>
+            <div class="art-card-title">A world of<br><em>what works.</em></div>
+            <div class="art-lines"><i></i><i></i><i></i></div>
+            <div class="art-card-foot"><span>CURATED FOR EDUCATORS</span><span>01 / 09</span></div>
+          </div>
+          <div class="floating-tile tile-teal"><span>✦</span><small>CREATE</small></div>
+          <div class="floating-tile tile-coral"><span>↗</span><small>INSPIRE</small></div>
+          <div class="floating-tile tile-yellow"><span>◎</span><small>DISCOVER</small></div>
+          <div class="art-caption">A LITTLE MORE<br>“THAT'S USEFUL!”</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>01 — FIND YOUR NEXT FAVOURITE TOOL</span><span>BUILT FOR EDUCATORS, EVERYWHERE <b>↓</b></span></div>
+    </section>
+
+    <section class="search-section" id="explore">
+      <div class="section-kicker">THE DIRECTORY <span>✳</span></div>
+      <div class="search-heading">
+        <div><h2>Find your <em>useful.</em></h2><p>Good resources, without the endless scrolling.</p></div>
+        <div class="resource-count"><strong id="resource-count">09</strong><span>STARTER PICKS<br>AND COUNTING</span></div>
+      </div>
+      <form class="search-box" id="search-form" role="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="search-input">Search tools and resources</label>
+        <input id="search-input" type="search" placeholder="Try “lesson planning”, “AI”, “quizzes”..." autocomplete="off">
+        <button type="submit">Search <span>→</span></button>
+      </form>
+      <div class="filter-row"><div class="filter-label">BROWSE BY</div><div class="filter-chips" id="filter-chips" aria-label="Filter resources by category"></div></div>
+      <div class="results-meta"><span id="results-label">A FEW GOOD PLACES TO START</span><button id="clear-filters" class="clear-button" hidden>Clear filters ×</button></div>
+      <div class="resource-grid" id="resource-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><span>✳</span><h3>No matches just yet.</h3><p>Try another search or clear your filters to explore everything.</p><button class="button button-dark" id="empty-clear">Show all resources</button></div>
+      <div class="directory-foot"><span>THE INTERNET IS BIG. YOUR SEARCH DOESN'T HAVE TO BE.</span><a href="mailto:hello@theusefulinternet.org?subject=Suggest%20a%20tool">Know something useful? Tell us <b>↗</b></a></div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="section-kicker">A PLACE FOR EVERY KIND OF IDEA <span>02 / 09</span></div>
+      <div class="categories-heading"><h2>What are you<br><em>working on?</em></h2><p>Start with what you need today. Follow the interesting things you find along the way.</p></div>
+      <div class="category-grid">
+        <a class="category-card cat-cream" href="#explore" data-category="Lesson Planning"><span class="cat-number">01 / PLAN</span><span class="cat-icon">✳</span><h3>Lesson<br>planning</h3><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-lilac" href="#explore" data-category="Content Creation"><span class="cat-number">02 / MAKE</span><span class="cat-icon">▧</span><h3>Content<br>creation</h3><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-mint" href="#explore" data-category="Assessment"><span class="cat-number">03 / CHECK</span><span class="cat-icon">◉</span><h3>Assessment<br>& feedback</h3><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-peach" href="#explore" data-category="Educational Games"><span class="cat-number">04 / PLAY</span><span class="cat-icon">✣</span><h3>Educational<br>games</h3><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-blue" href="#explore" data-category="Teaching Resources"><span class="cat-number">05 / LEARN</span><span class="cat-icon">⌘</span><h3>Teaching<br>resources</h3><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-yellow" href="#explore" data-category="AI for Teachers"><span class="cat-number">06 / EXPLORE</span><span class="cat-icon">✧</span><h3>AI for<br>teachers</h3><span class="cat-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="caribbean-section" id="caribbean">
+      <div class="caribbean-pattern" aria-hidden="true">✳　✦　✳　✦　✳</div>
+      <div class="caribbean-content">
+        <div class="section-kicker light-kicker">ROOTED HERE. USEFUL EVERYWHERE. <span>03 / THE CARIBBEAN</span></div>
+        <div class="caribbean-layout">
+          <div><div class="island-label"><span></span> A SPECIAL PLACE IN OUR STORY</div><h2>Big ideas.<br><em>Island roots.</em></h2></div>
+          <div class="caribbean-copy"><p>Great teaching happens everywhere. So should great resources. We're making space for the tools, curriculum links and practical ideas that speak to the realities of Caribbean classrooms — from Trinidad and Tobago to the wider region.</p><a class="button button-light" href="mailto:hello@theusefulinternet.org?subject=Caribbean%20educator%20resource">Explore Caribbean resources <span>↗</span></a></div>
+        </div>
+        <div class="island-links">
+          <a href="https://www.moe.gov.tt/" target="_blank" rel="noopener noreferrer"><span>01</span><b>Trinidad & Tobago</b><small>Ministry of Education ↗</small></a>
+          <a href="https://www.cxc.org/" target="_blank" rel="noopener noreferrer"><span>02</span><b>CXC & examinations</b><small>Caribbean Examinations Council ↗</small></a>
+          <a href="https://www.caricom.org/" target="_blank" rel="noopener noreferrer"><span>03</span><b>Regional connections</b><small>CARICOM ↗</small></a>
+        </div>
+        <p class="caribbean-footnote">A growing collection. Have a regional resource to recommend? <a href="mailto:hello@theusefulinternet.org?subject=Caribbean%20resource%20suggestion">We'd love to hear about it.</a></p>
+      </div>
+      <div class="sun-disc" aria-hidden="true"><span>THE<br>CARIBBEAN<br>IS IN THE<br>DETAILS.</span></div>
+    </section>
+
+    <section class="manifesto-section" id="about">
+      <div class="manifesto-mark">“</div>
+      <div class="manifesto-main"><div class="section-kicker">WHY WE'RE HERE <span>04 / OUR POINT OF VIEW</span></div><h2>Technology should<br>make teaching <em>more human.</em></h2></div>
+      <div class="manifesto-aside"><p>Not every shiny new app deserves your attention. We believe in useful over overwhelming: thoughtful picks, honest descriptions and resources that earn a place in your classroom.</p><a class="text-link" href="mailto:hello@theusefulinternet.org">A little more about us <span>→</span></a></div>
+    </section>
+
+    <section class="closing-cta"><div class="cta-spark">✳</div><div><div class="section-kicker">GOOD THINGS ARE BETTER SHARED</div><h2>Found something<br><em>worth passing on?</em></h2></div><a class="button button-dark" href="mailto:hello@theusefulinternet.org?subject=Suggest%20a%20resource">Share a useful find <span>↗</span></a></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand brand-footer" href="#"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span class="brand-name">the useful <b>internet</b><small>GOOD TOOLS. BETTER TEACHING.</small></span></a><p>A thoughtful corner of the internet<br>for people who help people learn.</p><a class="back-top" href="#">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> THE USEFUL INTERNET</span><span>MADE FOR THE CURIOUS. ROOTED IN THE CARIBBEAN. <b>✳</b></span><a href="mailto:hello@theusefulinternet.org">SAY HELLO ↗</a></div>
+  </footer>
+
+  <dialog class="resource-dialog" id="resource-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Close details">×</button><div id="dialog-content"></div></dialog>
+</body>
+</html>
