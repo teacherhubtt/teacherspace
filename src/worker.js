@@ -23,13 +23,13 @@ async function route(request,env){
  if(path.startsWith("/api/")&&!sameOrigin(request))return fail("Cross-origin request rejected.",403);
  if(path==="/api/auth/register"&&method==="POST"){
   const data=await body(request);if(!data||!validEmail(data.email)||typeof data.name!=="string"||data.name.trim().length<2||data.name.trim().length>80||typeof data.password!=="string"||data.password.length<12||data.password.length>128)return fail("Enter a valid email, a name (2–80 characters), and a password of 12–128 characters.");
-  const email=data.email.trim().toLowerCase(),salt=hex(crypto.getRandomValues(new Uint8Array(16))),passwordHash=await hashPassword(data.password,salt),userId=id();
-  try{await env.DB.prepare("INSERT INTO users(id,email,display_name,password_hash,password_salt) VALUES(?,?,?,?,?)").bind(userId,email,data.name.trim(),passwordHash,salt).run();const cookie=await createSession(userId,request,env);return json({user:{id:userId,email,name:data.name.trim(),role:"learner"}},201,{"set-cookie":cookie});}catch(e){return fail("An account with that email may already exist.",409)}
+  const email=data.email.trim().toLowerCase(),salt=hex(crypto.getRandomValues(new Uint8Array(16))),passwordHash=await hashPassword(data.password,salt),userId=id(),adminEmails=(env.ADMIN_EMAILS||"").split(",").map(x=>x.trim().toLowerCase()).filter(Boolean),role=adminEmails.includes(email)?"admin":"learner";
+  try{await env.DB.prepare("undefined").bind(userId,email,data.name.trim(),passwordHash,salt,role).run();const cookie=await createSession(userId,request,env);return json({user:{id:userId,email,name:data.name.trim(),role}},201,{"set-cookie":cookie});}catch(e){return fail("An account with that email may already exist.",409)}
  }
  if(path==="/api/auth/login"&&method==="POST"){
   const data=await body(request);if(!data||!validEmail(data.email)||typeof data.password!=="string")return fail("Enter your email and password.");
   const row=await env.DB.prepare("SELECT * FROM users WHERE email=? COLLATE NOCASE").bind(data.email.trim()).first();if(!row||row.status!=="active"||await hashPassword(data.password,row.password_salt)!==row.password_hash)return fail("Email or password is incorrect.",401);
-  await env.DB.prepare("UPDATE users SET last_login_at=CURRENT_TIMESTAMP WHERE id=?").bind(row.id).run();const cookie=await createSession(row.id,request,env);return json({user:safeUser(row)},200,{"set-cookie":cookie});
+  const adminEmails=(env.ADMIN_EMAILS||"").split(",").map(x=>x.trim().toLowerCase()).filter(Boolean),role=adminEmails.includes(row.email.toLowerCase())?"admin":"learner";await env.DB.prepare("UPDATE users SET last_login_at=CURRENT_TIMESTAMP,role=? WHERE id=?").bind(role,row.id).run();row.role=role;const cookie=await createSession(row.id,request,env);return json({user:safeUser(row)},200,{"set-cookie":cookie});
  }
  if(path==="/api/auth/logout"&&method==="POST"){const token=cookieValue(request,COOKIE);if(token)await env.DB.prepare("DELETE FROM sessions WHERE token_hash=?").bind(await digest(token)).run();return json({ok:true},200,{"set-cookie":clearCookie(request)});}
  const user=await currentUser(request,env);
