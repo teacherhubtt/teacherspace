@@ -74,10 +74,14 @@ function openDetails(id) {
     <div class="dialog-details">
       <div><span>HOW TEACHERS CAN USE IT</span><p>${escapeHTML(item.use)}</p></div>
       <div><span>SUBJECTS & LEARNERS</span><p>${escapeHTML(item.audience)}</p></div>
-      <div><span>PRICING</span><p>${escapeHTML(item.pricing)}</p></div>
+      <div><span>PRICING & ACCESS</span><p>${escapeHTML(item.pricing)}</p></div>
+      ${item.license ? `<div><span>LICENCE & OWNERSHIP</span><p>${escapeHTML(item.license)}</p></div>` : ""}
+      ${item.access ? `<div><span>HOW IT WORKS</span><p>${escapeHTML(item.access)}</p></div>` : ""}
     </div>
-    <a class="button button-dark dialog-visit" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Visit the official website <span>↗</span></a>
-    <p class="dialog-note">Opens the resource's official website in a new tab. Pricing and features can change; check the provider for current details.</p>`;
+    <div class="dialog-actions"><a class="button button-dark dialog-visit" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Visit official website <span>↗</span></a>
+      ${item.tutorial ? `<a class="button button-outline dialog-visit" href="${escapeHTML(item.tutorial)}" target="_blank" rel="noopener noreferrer">How-to guides <span>↗</span></a>` : ""}
+      ${item.video ? `<a class="text-link dialog-video" href="${escapeHTML(item.video)}" target="_blank" rel="noopener noreferrer">Watch video tutorials ↗</a>` : ""}</div>
+    <p class="dialog-note">Opens the resource's official website in a new tab. Pricing, features and licence terms can change; check the provider for current details before adopting or redistributing materials.</p>`;
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
 
