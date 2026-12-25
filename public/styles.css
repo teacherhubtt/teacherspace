@@ -286,3 +286,6 @@ body::before{content:"";position:fixed;z-index:100;top:0;left:0;height:3px;width
  .hero-art{--pointer-x:0px!important;--pointer-y:0px!important}
  .reveal{transform:translateY(18px)}
 }
+
+.hero-art{transform:translate3d(var(--pointer-x),var(--pointer-y),0);transition:transform .45s var(--motion-ease)}
+@media(max-width:700px){.hero-art{transform:scale(.83)}}
