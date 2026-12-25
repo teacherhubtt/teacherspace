@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - feature/full-lms-foundation
+      - feature/standard1-multimedia
   pull_request:
     branches:
       - main
