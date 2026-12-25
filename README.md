@@ -102,3 +102,9 @@ The `feature/full-lms-foundation` branch contains the first D1-backed LMS founda
 3. Test registration, sign-in, sign-out, course enrolment and progress APIs against a preview deployment before merging to `main`.
 
 This is an initial backend foundation, not yet a feature-complete LMS. Password reset, email verification, rate limiting, instructor/course-authoring workflows, certificates, assignment workflows, discussions, moderation, richer analytics and comprehensive security testing remain to be implemented. The course catalogue is still authored as version-controlled content; it is not yet an instructor-facing course builder. The expanded course migrations (`0004_expand_course_curriculum.sql` and `0005_seed_additional_teacher_courses.sql`) must be applied to the remote D1 database before the updated curriculum is released.
+
+### Course capstones and printable toolkit
+- Each of the eight courses now includes a capstone project, a four-part self-assessment rubric and a downloadable course-specific planning template.
+- Printable templates cover lesson design, H5P storyboarding, video lesson planning, Moodle course mapping, responsible AI classroom agreements, digital assessment, OER attribution and low-bandwidth continuity planning.
+- The course player presents the capstone on the final lesson and lets learners review rubric criteria interactively. This self-review is a learning aid; it is not yet a graded submission or a persisted LMS assessment record.
+- Curated video embeds have been added to selected H5P, AI literacy and offline-learning lessons. External videos remain credited to their creators and are not presented as original The Useful Internet productions.
