@@ -3,3 +3,5 @@
 @media(max-width:580px){.lms-intro{padding:54px 22px}.lms-page{padding:48px 20px 70px}.lms-course-grid{grid-template-columns:1fr}.lms-course{min-height:0;padding:21px}.lms-player-layout{padding:0 15px;margin-top:20px}.lms-player-head{padding:28px 20px}.lms-lesson-nav{grid-template-columns:1fr}.lms-reading,.lms-quiz{padding:19px}.lms-lesson-actions{align-items:stretch;flex-direction:column}.lms-complete,.lms-next{text-align:center}.lms-topline h2{font-size:32px}}
 
 .lms-course-cta{padding-bottom:0}
+
+.lms-quiz-question{font-size:12px;line-height:1.6}
