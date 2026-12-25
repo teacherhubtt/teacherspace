@@ -108,3 +108,14 @@ This is an initial backend foundation, not yet a feature-complete LMS. Password 
 - Printable templates cover lesson design, H5P storyboarding, video lesson planning, Moodle course mapping, responsible AI classroom agreements, digital assessment, OER attribution and low-bandwidth continuity planning.
 - The course player presents the capstone on the final lesson and lets learners review rubric criteria interactively. This self-review is a learning aid; it is not yet a graded submission or a persisted LMS assessment record.
 - Curated video embeds have been added to selected H5P, AI literacy and offline-learning lessons. External videos remain credited to their creators and are not presented as original The Useful Internet productions.
+
+
+### Standard 1 student learning experience
+- A separate child-focused experience is available at `public/standard-1.html`, with its own stylesheet, curriculum data and interactive lesson player.
+- The initial learning catalogue represents all nine Ministry Standard 1 subject areas and contains 27 starter lessons, three cross-curricular missions, student-facing learning goals, explanations, examples, practice tasks, short checks for understanding, and further-practice suggestions.
+- The student portal has subject search, browser text-to-speech, completion stars and progress indicators. In this first iteration, student progress is stored only in the current browser/device.
+- The content is informed by the Ministry's published 2013 Standard 1 Curriculum Guides. The official guide distinguishes content, skills, dispositions, outcomes and elaborations. The initial lesson set is a curriculum-aligned starting point, not yet a verified exhaustive mapping of every outcome and elaboration in all nine subject guides.
+- The Ministry's stated curriculum approach also calls for integrated thematic learning, cross-curricular literacy and numeracy, ICT infusion, assessment for learning, values including HFLE, and differentiated instruction. These are design requirements for the next content-completion pass.
+- Before using the student area with real children at scale, add teacher/guardian-managed learner profiles, privacy controls, age-appropriate access and school safeguarding review. Do not enable independent child self-registration.
+- Physical Education tasks require teacher/adult supervision.
+- Official source: [Ministry Standard 1 Curriculum Guide (PDF)](https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/3-Curriculum-Guides-Std-1.pdf); [Ministry Primary Curriculum](https://www.moe.gov.tt/primary/); [Curriculum Guides](https://www.moe.gov.tt/curriculum-guides/).
