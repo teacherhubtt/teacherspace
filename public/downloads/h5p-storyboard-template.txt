@@ -1,0 +1,40 @@
+THE USEFUL INTERNET — H5P ACTIVITY STORYBOARD
+
+Course / subject: ______________________________
+Topic: ________________________________________
+Target learners: _______________________________
+Learning objective: ____________________________
+Chosen H5P content type: ________________________
+
+DESIGN THE LEARNER EXPERIENCE
+1. What should learners know or do before starting?
+________________________________________________
+2. What is the first instruction they see?
+________________________________________________
+3. What interaction will make their thinking visible?
+________________________________________________
+4. What misconception might appear?
+________________________________________________
+
+QUESTION / INTERACTION PLAN
+Interaction 1 — prompt: _________________________
+Options / expected response: ____________________
+Feedback for correct response: __________________
+Feedback for likely error: _______________________
+
+Interaction 2 — prompt: _________________________
+Options / expected response: ____________________
+Feedback for correct response: __________________
+Feedback for likely error: _______________________
+
+ACCESSIBILITY AND TESTING
+[ ] Instructions are concise and clear
+[ ] Keyboard interaction is possible
+[ ] Colour is not the only signal
+[ ] Images have useful alternative text
+[ ] Video has captions / transcript
+[ ] Tested on a phone and a computer
+[ ] Links and feedback work
+
+Learner test feedback / improvement:
+________________________________________________
