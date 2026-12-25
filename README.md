@@ -8,7 +8,8 @@ A custom, responsive directory of digital tools and teaching resources for educa
 - Custom CSS design system (no framework dependency)
 - Vanilla JavaScript ES modules
 - Structured resource catalogue in `resources.js`
-- Static hosting on Cloudflare Pages
+- Cloudflare Workers Static Assets for hosting and delivery
+- GitHub-connected Cloudflare Workers Builds for automatic deployments
 
 ## Run locally
 
@@ -20,16 +21,24 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Cloudflare Pages
+## Cloudflare deployment
 
-When connecting the GitHub repository:
+This repository is configured for **Cloudflare Workers Static Assets** (the current recommended approach for new static sites), not Cloudflare Pages.
 
-- Framework preset: None
-- Build command: leave blank
-- Build output directory: /
-- Production branch: main
+The `wrangler.jsonc` file tells Wrangler to deploy the repository root as static assets and to serve the custom `404.html` page for missing URLs.
 
-Every push to the connected production branch triggers a new deployment.
+When connecting this repository in Cloudflare Workers Builds, use:
+
+- Worker name: `teacherspace` (must match the `name` in `wrangler.jsonc`)
+- Git branch: `main`
+- Root directory: `/` (repository root; leave default if already root)
+- Build command: leave blank (there is no build step)
+- Deploy command: `npx wrangler deploy`
+- Preview builds: enable if desired; pull-request previews are useful for checking changes
+
+Do not add a separate build output directory in the dashboard. The static asset directory is defined in `wrangler.jsonc` as `.`.
+
+Every push to `main` triggers a production deployment after the Git integration is connected. Preview branches can be used to review changes before merging.
 
 ## Project structure
 
@@ -37,6 +46,9 @@ Every push to the connected production branch triggers a new deployment.
 - `styles.css` — responsive design system and visual styling
 - `app.js` — search, category filters, mobile navigation and resource details
 - `resources.js` — editable directory content
+- `wrangler.jsonc` — Cloudflare Workers Static Assets configuration
+- `404.html` — branded not-found page
+- `_headers` — security and content policy headers
 
 ## Editorial notes
 
@@ -44,7 +56,7 @@ Resource descriptions are concise starting points, not endorsements. Providers m
 
 ## Next build priorities
 
-1. Add a dedicated resource detail route and richer resource metadata.
+1. Add dedicated resource detail routes and richer resource metadata.
 2. Add curated Caribbean curriculum, CSEC/CAPE and low-bandwidth collections.
 3. Add a submission workflow with moderation.
 4. Add analytics only if needed, with an appropriate privacy notice.
