@@ -17,9 +17,9 @@ const videos=[
 {match:/Places on a map/i,id:"vJtQBJepc10",title:"Map skills for young learners",source:"Educational map skills resource"},
 {match:/Los días de la semana/i,id:"rphHWuPyrog",title:"Days of the week in Spanish",source:"Gracie's Corner"},
 {match:/balance|Move your body/i,id:"-LqxE4xmwoo",title:"Movement skills and body control",source:"PHSports"},
-{match:/run and jump|Active movement/i,id:"Br4sQmiJ1jU",title:"Healthy habits after activity",source:"Smile and Learn"},
-{match:/Explore colour|Colour and line/i,id:"wHMtvko29KQ",title:"Mixing primary colours",source:"Cube for Teachers"},
-{match:/People who help|kindness|community/i,id:"gFokF5bkfkM",title:"Kindness and sharing",source:"ABCmouse"}
+{match:/Running and jumping/i,id:"Br4sQmiJ1jU",title:"Healthy habits after activity",source:"Smile and Learn"},
+{match:/Colours, lines and shapes/i,id:"wHMtvko29KQ",title:"Mixing primary colours",source:"Cube for Teachers"},
+{match:/Community spirit|kindness/i,id:"gFokF5bkfkM",title:"Kindness and sharing",source:"ABCmouse"}
 ];
 $("#lesson-count").textContent=totalLessons;
 function updateProgress(){const done=standard1Subjects.reduce((n,s)=>n+s.lessons.filter(l=>completed(s.id).includes(l.id)).length,0);$("#total-stars").textContent=done;$("#total-progress-bar").value=Math.round(done/totalLessons*100);$("#total-progress-text").textContent=done+" of "+totalLessons+" lessons completed";}
