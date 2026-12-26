@@ -11,3 +11,35 @@
 .lms-resources{padding:18px 21px;margin:18px 0;background:#f5f6f1;border:1px solid var(--line)}.lms-resources h3{font:800 13px var(--display);margin:0 0 9px}.lms-resources ul{margin:0;padding-left:18px;display:grid;gap:7px}.lms-resources li{font-size:10px;line-height:1.5;color:#667970}.lms-resources a{color:#1d776d;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 .lms-toolkit-link{display:inline-flex;align-items:center;margin:0 0 12px;color:#1c776b;font-size:10px;font-weight:800;text-decoration:underline;text-underline-offset:3px}.lms-capstone{margin:24px 0;padding:24px;background:#f2f5ef;border:1px solid #dce5d9;border-left:4px solid #278778}.lms-capstone-kicker{font-size:8px;font-weight:900;letter-spacing:1.4px;color:#28776d}.lms-capstone h3{font:800 25px/1.12 var(--display);letter-spacing:-.7px;margin:10px 0}.lms-capstone>p{font-size:11px;line-height:1.75;color:#5c6f67}.lms-capstone-deliverable{display:grid;gap:5px;padding:13px 15px;background:#fff;margin:16px 0}.lms-capstone-deliverable strong,.lms-capstone h4{font-size:10px;font-weight:900;color:#234f49}.lms-capstone-deliverable span{font-size:10px;line-height:1.6;color:#52645d}.lms-capstone h4{margin:20px 0 5px}.lms-capstone .lms-rubric-intro{font-size:10px;margin:5px 0 12px}.lms-rubric{display:grid;gap:8px}.lms-rubric-item{display:flex;align-items:flex-start;gap:10px;padding:12px;background:#fff;border:1px solid #e1e8df;cursor:pointer}.lms-rubric-item input{margin:3px 0 0;accent-color:#238779}.lms-rubric-item span{display:grid;gap:4px}.lms-rubric-item strong{font-size:10px;color:#263e39}.lms-rubric-item small{font-size:9px;line-height:1.55;color:#687970}.lms-rubric-summary{font-size:9px!important;font-weight:800;color:#26796c!important}.lms-download{display:inline-flex;margin-top:5px;padding:12px 15px;background:#102b3f;color:#fff;font-size:10px;font-weight:800;text-decoration:none}.lms-download:hover{background:#1e655d}
+
+
+/* Rich teacher-course resource toolkit */
+.lms-course-extras{margin:24px 0;padding:22px;background:#f1f5f0;border:1px solid #dfe8df}
+.lms-extra-heading>span,.lms-mini-challenge>span{font-size:8px;letter-spacing:1.5px;font-weight:900;color:#24776b}
+.lms-extra-heading h3{font:800 23px/1.15 var(--display);letter-spacing:-.6px;color:#183c4d;margin:8px 0}
+.lms-extra-heading p{font-size:11px;line-height:1.7;color:#667970;margin:0 0 17px}
+.lms-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.lms-process-step{min-height:130px;padding:14px;background:#fff;border:1px solid #e1e8df;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.lms-process-step>span{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#dff0e9;color:#24776b;font-size:9px;font-weight:900}
+.lms-process-step strong{font:800 12px var(--display);color:#244b4a}
+.lms-process-step small{font-size:9px;line-height:1.55;color:#718078}
+.lms-extra-resources{margin-top:22px}
+.lms-extra-resources h4{font:800 14px var(--display);margin:0 0 11px;color:#244b4a}
+.lms-extra-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.lms-extra-link{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:14px;background:#fff;border:1px solid #e0e7df;text-decoration:none;min-width:0}
+.lms-extra-link>span{font-size:8px;text-transform:uppercase;letter-spacing:1px;font-weight:900;color:#24776b}
+.lms-extra-link strong{font:800 12px/1.4 var(--display);color:#183c4d}
+.lms-extra-link small{font-size:9px;line-height:1.55;color:#6e7d75}
+.lms-extra-link b{font-size:9px;color:#24776b;margin-top:auto}
+.lms-extra-link:hover{border-color:#70b8a6;transform:translateY(-1px)}
+.lms-extra-note{font-size:9px;line-height:1.6;color:#7b8981;margin:11px 0 0}
+.lms-mini-challenge{margin-top:22px;padding:18px;background:#fff;border:1px solid #dce6df}
+.lms-mini-challenge h4{font:800 15px/1.45 var(--display);color:#183c4d;margin:8px 0 12px}
+.lms-mini-options{display:grid;gap:7px}
+.lms-mini-options button{padding:11px 13px;text-align:left;border:1px solid #e0e7df;background:#fafbf8;color:#344f4a;font-size:10px;line-height:1.5;cursor:pointer}
+.lms-mini-options button:hover:not(:disabled){border-color:#5ca995;background:#f0f8f3}
+.lms-mini-options button:disabled{cursor:default;opacity:1}
+.lms-mini-options button.is-correct{border-color:#398b75;background:#e5f4ec}
+.lms-mini-options button.is-selected-wrong{border-color:#cf8b71;background:#fff0e9}
+.lms-mini-challenge>p{font-size:10px;line-height:1.65;color:#526b61;margin:12px 0 0}
+@media(max-width:650px){.lms-course-extras{padding:15px}.lms-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lms-process-step{min-height:118px}.lms-extra-link-grid{grid-template-columns:1fr}}
