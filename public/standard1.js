@@ -8,17 +8,10 @@ const elaSubject=standard1Subjects.find(subject=>subject.id==="ela");
 if(elaSubject){elaSubject.lessons.push(...standard1ELAComplete);elaSubject.strands=standard1ELASummary.strands;elaSubject.outcomes=standard1ELASummary.coverage;elaSubject.intro=standard1ELASummary.note;}
 Object.assign(lessonResources,standard1ELAResources);
 const standard1ELAUnitByLesson={};
-const standard1ELAToolByLesson={
- "ela-listening-sounds":"oral","ela-listening-strategies":"oral","ela-nonverbal-communication":"oral","ela-courtesies":"oral","ela-creole-standard-english":"grammar","ela-pronunciation-enunciation":"oral","ela-expressive-performance":"oral","ela-listen-talk":"oral",
- "ela-phonemic-awareness":"sounds","ela-phonics-patterns":"phonics","ela-diphthongs-vowels":"phonics","ela-word-attack-strategies":"sounds","ela-reading-genres":"story","ela-word-analysis":"phonics","ela-high-frequency-words":"wordSort","ela-reading-fluency":"story","ela-text-features":"story","ela-comprehension-main-idea":"story","ela-comprehension-inference":"story","ela-prediction-sequencing":"storySequence","ela-story-elements":"story","ela-story-conflict-characters":"story","ela-story-sequence":"storySequence","ela-vocabulary-in-context":"grammar","ela-vocabulary-word-relationships":"grammar","ela-spelling-patterns":"wordSort","ela-prefixes-suffixes":"phonics","ela-word-families":"wordSort","ela-reading":"story",
- "ela-poetry-sound-patterns":"oral","ela-literary-devices":"oral",
- "ela-handwriting":"handwriting","ela-capitalisation-punctuation":"punctuation","ela-subject-verb-agreement":"grammar","ela-verb-tenses":"grammar","ela-parts-of-speech":"grammar","ela-compound-sentences":"grammar","ela-writing-process":"writing","ela-paragraph-structure":"writing","ela-reflective-writing":"writing","ela-writing":"writing",
- "ela-media-messages":"media","ela-media-visual-techniques":"media","ela-characters-and-values":"story","ela-media-purpose-forms":"media","ela-create-media":"media","ela-integrated-literacy-project":"media"
-};
 standard1ELAEnrichment.units.forEach(unit=>unit.lessonIds.forEach(id=>{standard1ELAUnitByLesson[id]=unit;}));
 elaSubject?.lessons.forEach(lesson=>{
  const video=standard1ELAEnrichment.videos[lesson.id]||null;
- const tool=standard1ELAEnrichment.tools[standard1ELAToolByLesson[lesson.id]||"oral"];
+ const tool=standard1ELAEnrichment.tools[standard1ELAEnrichment.interactiveByLesson[lesson.id]||"oral"];
  lesson.elaUnitId=standard1ELAUnitByLesson[lesson.id]?.id||"";
  lesson.mediaVideo=video;
  lesson.interactiveResource=tool;
