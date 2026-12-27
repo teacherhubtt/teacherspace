@@ -12,10 +12,12 @@ export const lessonResources = {
 {type:"Create",title:"My sentence and picture",description:"Write one complete sentence, draw a matching picture and read it aloud.",url:"https://learn.moe.gov.tt/course/index.php?categoryid=35044"}
 ],
 "math-count":[
+{type:"Play",title:"Ten-frame number builder",description:"Use a ten frame to recognise quantities, compare groups and find how many more make ten. GeoGebra elementary applet.",url:"https://www.geogebra.org/m/f6hms3en"},
 {type:"Play",title:"Build numbers with number frames",description:"Drag counters to make groups, count them and compare which has more.",url:"https://toytheater.com/number-frames/"},
 {type:"Play",title:"Ten-frame cards",description:"Recognise quantities quickly and compare number pictures.",url:"https://toytheater.com/ten-frame-cards/"}
 ],
 "math-add":[
+{type:"Play",title:"Explore addition on a number line",description:"Move markers along a number line and show addition as jumps. Use small numbers and explain each step.",url:"https://www.geogebra.org/m/CfJPUyfJ"},
 {type:"Watch",title:"Learn with a ten frame",description:"See how a ten frame helps us show number bonds and addition.",url:"https://www.youtube.com/watch?v=TaqlqgXTjho"},
 {type:"Play",title:"Two-colour counter ten frame",description:"Build two groups, combine them and say the addition sentence.",url:"https://toytheater.com/two-color-counter-ten-frame/"}
 ],
