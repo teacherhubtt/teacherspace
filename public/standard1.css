@@ -169,3 +169,20 @@
 @media(max-width:640px){.ela-module-grid{grid-template-columns:1fr}.ela-course-map{padding:12px}.ela-module-card{padding:12px}}
 
 .ela-retry-button{margin:8px 0;padding:8px 12px;border:1px solid #8cb9ae;border-radius:9px;background:#f0f8f5;color:#176f68;font:800 11px var(--body);cursor:pointer}.ela-retry-button:focus-visible{outline:3px solid #ed9b51;outline-offset:3px}
+
+
+/* Keep the ELA curriculum navigator readable inside the lesson sidebar. */
+.lesson-sidebar .ela-course-map{padding:14px;min-width:0}
+.lesson-sidebar .ela-module-grid{grid-template-columns:minmax(0,1fr);gap:9px}
+.lesson-sidebar .ela-module-card{min-width:0;padding:12px}
+.lesson-sidebar .ela-module-card>strong{font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.lesson-sidebar .ela-module-card p,
+.lesson-sidebar .ela-module-card small{overflow-wrap:anywhere}
+.lesson-sidebar .ela-module-card button{width:100%;line-height:1.45;white-space:normal}
+.lesson-sidebar .ela-course-check{width:100%;line-height:1.45;white-space:normal}
+@media(max-width:900px){
+  .lesson-layout{grid-template-columns:minmax(235px,290px) minmax(0,1fr)}
+}
+@media(max-width:650px){
+  .lesson-layout{grid-template-columns:minmax(0,1fr)}
+}
