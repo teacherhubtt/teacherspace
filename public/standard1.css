@@ -107,3 +107,36 @@
 .resource-open{margin-top:auto;padding-top:4px;color:#247766;font-size:10px;font-weight:1000}
 .resource-safety{margin:13px 0 0;color:#748391;font-size:10px;line-height:1.5}
 @media(max-width:650px){.rich-resource-grid{grid-template-columns:1fr}.visual-guide{padding:14px}.visual-guide-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-guide-step{min-height:115px}}
+
+/* Additional lesson simulations and quick challenges */
+.embedded-learning{margin:22px 0;padding:20px;background:#eef4f0;border:1px solid #dbe7df;border-radius:12px}
+.embedded-learning h3{margin:8px 0;font:800 20px var(--display);color:#183c4d}
+.embedded-learning p{font-size:12px;line-height:1.7;color:#526b61}
+.embedded-frame{width:100%;aspect-ratio:16/9;min-height:300px;background:#102b3f;border-radius:8px;overflow:hidden}
+.embedded-frame iframe{width:100%;height:100%;min-height:300px;border:0}
+.embed-fallback{font-size:10px!important;margin:10px 0 0}
+.embed-fallback a,.resource-item a{color:#176f67;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.extension-activity{border-color:#cfe3d7}
+.extension-activity .lab-choice{min-height:48px}
+@media(max-width:600px){.embedded-learning{padding:14px}.embedded-frame,.embedded-frame iframe{min-height:230px}}
+
+
+/* Curriculum transparency and Universal Design for Learning supports */
+.curriculum-objectives,.udl-panel{margin:20px 0;padding:20px 22px;border:1px solid #dce7e7;border-radius:18px;background:#f5faf9}
+.curriculum-objectives h3,.udl-panel h3{margin:7px 0 10px;color:#183d50;font:800 20px var(--display)}
+.curriculum-objectives ul,.udl-panel ul{margin:10px 0 0;padding-left:21px}
+.curriculum-objectives li,.udl-panel li{margin:7px 0;line-height:1.55;color:#34495b}
+.objective-codes{font-size:13px;font-weight:800;color:#39756c}
+.udl-panel{background:#fff9ed;border-color:#f0e3c9}
+.udl-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+.udl-columns>div{padding:14px;background:#fff;border:1px solid #eee4d3;border-radius:13px}
+.udl-columns strong{color:#24465b}
+.udl-panel>p{line-height:1.6;color:#405467}
+@media(max-width:620px){.curriculum-objectives,.udl-panel{padding:16px}.udl-columns{grid-template-columns:1fr;gap:10px}}
+
+
+.ela-course-map{margin:0 0 14px;padding:13px 14px;border-radius:13px;background:#eef7f4;border:1px solid #d8e9e2;color:#24465b}
+.ela-course-map strong{display:block;font-size:13px;font-weight:900}
+.ela-course-map ul{padding-left:18px;margin:8px 0;font-size:11px;line-height:1.55;color:#536778}
+.ela-course-map p{font-size:11px;line-height:1.45;color:#536778;margin:7px 0}
+.ela-course-map a{font-size:11px;font-weight:800;color:#176f68;text-decoration:underline}
