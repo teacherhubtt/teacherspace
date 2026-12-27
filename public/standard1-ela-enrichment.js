@@ -2,21 +2,21 @@
 // Curated video references are selected for the stated learning focus; external tools open in a new tab.
 export const standard1ELAEnrichment={
  units:[
-  {id:"oral",title:"Module 1 · Oral communication and language awareness",summary:"Listen actively, interpret messages, communicate respectfully, use non-verbal cues and build confidence across English Creole and Standard English contexts.",lessonIds:["ela-listening-sounds","ela-listening-strategies","ela-nonverbal-communication","ela-courtesies","ela-creole-standard-english","ela-listen-talk"],outcomes:["Outcomes 1–5","Content and skills 1.1–5.3"],check:[
+  {id:"oral",title:"Module 1 · Oral communication and language awareness",summary:"Listen actively, interpret messages, communicate respectfully, use non-verbal cues and build confidence across English Creole and Standard English contexts.",lessonIds:["ela-listening-sounds","ela-listening-strategies","ela-nonverbal-communication","ela-courtesies","ela-creole-standard-english","ela-pronunciation-enunciation","ela-expressive-performance","ela-listen-talk"],outcomes:["Outcomes 1–5","Content and skills 1.1–5.3"],check:[
    {q:"What should a listener do before responding?",opts:["Listen for meaning","Interrupt quickly","Ignore the speaker"],a:0,why:"Listening first helps us understand the speaker's message."},
    {q:"Which question asks for a reason?",opts:["Who?","Why?","Where?"],a:1,why:"Why asks for a reason."},
    {q:"Which is a respectful non-verbal choice?",opts:["Stand very close when asked to step back","Use a comfortable distance and attentive expression","Turn away while someone speaks"],a:1,why:"Respectful body language considers the other person's comfort."},
    {q:"What is code-switching?",opts:["Choosing a language variety for audience and context","Saying a home language is wrong","Speaking louder"],a:0,why:"Speakers can use different varieties for different contexts."},
    {q:"Which action shows a common courtesy?",opts:["Thanking someone for help","Talking over a speaker","Ignoring a greeting"],a:0,why:"Greetings and thanks help people communicate respectfully."}
   ]},
-  {id:"reading",title:"Module 2 · Reading, phonics and vocabulary",summary:"Build phonemic awareness, decode increasingly complex words, read fluently, use vocabulary and apply comprehension strategies across literary and informational texts.",lessonIds:["ela-phonemic-awareness","ela-phonics-patterns","ela-word-analysis","ela-high-frequency-words","ela-reading-fluency","ela-text-features","ela-comprehension-main-idea","ela-comprehension-inference","ela-prediction-sequencing","ela-vocabulary-in-context","ela-spelling-patterns","ela-prefixes-suffixes","ela-word-families","ela-reading"],outcomes:["Outcomes 6–10","Content and skills 6.1–9.2 and 21–22"],check:[
+  {id:"reading",title:"Module 2 · Reading, phonics and vocabulary",summary:"Build phonemic awareness, decode increasingly complex words, read fluently, use vocabulary and apply comprehension strategies across literary and informational texts.",lessonIds:["ela-phonemic-awareness","ela-phonics-patterns","ela-diphthongs-vowels","ela-word-attack-strategies","ela-reading-genres","ela-word-analysis","ela-high-frequency-words","ela-reading-fluency","ela-text-features","ela-comprehension-main-idea","ela-comprehension-inference","ela-prediction-sequencing","ela-vocabulary-in-context","ela-vocabulary-word-relationships","ela-spelling-patterns","ela-prefixes-suffixes","ela-word-families","ela-reading"],outcomes:["Outcomes 6–10","Content and skills 6.1–9.2 and 21–22"],check:[
    {q:"How many sounds are in ship?",opts:["Two","Three","Four"],a:1,why:"Ship has three phonemes: /sh/, /i/, /p/."},
    {q:"Which word contains a diphthong?",opts:["cat","coin","sun"],a:1,why:"The oi in coin represents a diphthong."},
    {q:"What is a supporting detail?",opts:["Information that explains the main idea","A different topic","The printer's name"],a:0,why:"Supporting details help explain the main idea."},
    {q:"What should a reader do when a sentence does not make sense?",opts:["Skip the whole page","Reread and use clues to self-correct","Guess without checking"],a:1,why:"Rereading and checking context help readers monitor meaning."},
    {q:"Which pair are synonyms?",opts:["happy / glad","hot / cold","up / down"],a:0,why:"Synonyms have similar meanings."}
   ]},
-  {id:"literature",title:"Module 3 · Literary appreciation",summary:"Enjoy and respond to stories, poems and songs; identify story grammar, character, setting, problem, action, resolution, rhyme, rhythm and figurative language.",lessonIds:["ela-story-elements","ela-story-sequence","ela-poetry-sound-patterns","ela-literary-devices"],outcomes:["Outcome 11","Content and skills 10.1–10.3"],check:[
+  {id:"literature",title:"Module 3 · Literary appreciation",summary:"Enjoy and respond to stories, poems and songs; identify story grammar, character, setting, problem, action, resolution, rhyme, rhythm and figurative language.",lessonIds:["ela-story-elements","ela-story-conflict-characters","ela-story-sequence","ela-poetry-sound-patterns","ela-literary-devices"],outcomes:["Outcome 11","Content and skills 10.1–10.3"],check:[
    {q:"Which part of a story tells where and when it happens?",opts:["Setting","Resolution","Title only"],a:0,why:"The setting tells the place and time."},
    {q:"What is the resolution?",opts:["The problem's solution","The first character","The rhyme pattern"],a:0,why:"The resolution shows how the story problem is solved."},
    {q:"Which pair rhymes?",opts:["tree / free","cat / sun","book / ball"],a:0,why:"Tree and free share an ending sound."},
@@ -30,7 +30,7 @@ export const standard1ELAEnrichment={
    {q:"What comes after drafting in the writing process?",opts:["Revising","Publishing","Prewriting"],a:0,why:"Writers revise after drafting to improve their ideas."},
    {q:"Which is a topic sentence?",opts:["Our school garden is a special place.","The second leaf is green.","Also, yesterday."],a:0,why:"A topic sentence introduces the paragraph's main idea."}
   ]},
-  {id:"media",title:"Module 5 · Media and information literacy",summary:"Interpret animated and other media texts critically, identify explicit and implied messages, distinguish real and imaginary content, explore form and purpose, and create for an audience.",lessonIds:["ela-media-messages","ela-characters-and-values","ela-media-purpose-forms","ela-create-media","ela-integrated-literacy-project"],outcomes:["Outcomes 14–16","Content and skills 23–26"],check:[
+  {id:"media",title:"Module 5 · Media and information literacy",summary:"Interpret animated and other media texts critically, identify explicit and implied messages, distinguish real and imaginary content, explore form and purpose, and create for an audience.",lessonIds:["ela-media-messages","ela-media-visual-techniques","ela-characters-and-values","ela-media-purpose-forms","ela-create-media","ela-integrated-literacy-project"],outcomes:["Outcomes 14–16","Content and skills 23–26"],check:[
    {q:"What is an implied message?",opts:["An idea suggested by clues","The printed title","A list of characters"],a:0,why:"An implied message is worked out from evidence."},
    {q:"Which is a useful media question?",opts:["What message is this trying to share?","How many buttons are on my shirt?","Can I copy every action?"],a:0,why:"Critical viewers consider the message and its evidence."},
    {q:"What should a creator decide first?",opts:["Audience and purpose","The number of buttons on a device","Whether to share private details"],a:0,why:"Audience and purpose guide the form and content."},
@@ -76,6 +76,15 @@ export const standard1ELAEnrichment={
   "ela-media-purpose-forms":{url:"https://learnenglishkids.britishcouncil.org/",title:"LearnEnglish Kids · stories, songs and video texts",source:"British Council"},
   "ela-create-media":{url:"https://www.scratchfoundation.org/learn/learning-library/create-story",title:"Scratch Foundation · video tutorial and interactive story creator",source:"Scratch Foundation"},
   "ela-integrated-literacy-project":{url:"https://www.scratchfoundation.org/learn/learning-library/create-story",title:"Scratch Foundation · plan and create a digital story",source:"Scratch Foundation"},
+
+  "ela-pronunciation-enunciation":{url:"https://home.oxfordowl.co.uk/phonics-videos/",title:"Oxford Owl · pronounce pure sounds clearly",source:"Oxford Owl"},
+  "ela-expressive-performance":{id:"MBxeKG7_Hq4",title:"Incy Wincy Spider · perform a rhyme with rhythm",source:"British Council LearnEnglish Kids"},
+  "ela-diphthongs-vowels":{url:"https://home.oxfordowl.co.uk/phonics-videos/",title:"Oxford Owl · vowel sounds and phonics patterns",source:"Oxford Owl"},
+  "ela-word-attack-strategies":{id:"rWCLWDhfx-U",title:"Phonological awareness · blend and segment sounds",source:"VOA Learning English"},
+  "ela-reading-genres":{id:"Oaw-d3r_gIc",title:"Goldilocks · read and listen to a story",source:"British Council LearnEnglish Kids"},
+  "ela-story-conflict-characters":{id:"GbzMC6qAzVU",title:"Little Red Riding Hood · characters and story problem",source:"British Council LearnEnglish Kids"},
+  "ela-vocabulary-word-relationships":{url:"https://learnenglishkids.britishcouncil.org/grammar-vocabulary",title:"British Council · grammar and vocabulary games",source:"British Council LearnEnglish Kids"},
+  "ela-media-visual-techniques":{id:"Oaw-d3r_gIc",title:"Goldilocks · examine images, words and story messages",source:"British Council LearnEnglish Kids"},
   "ela-reading":{id:"Oaw-d3r_gIc",title:"Goldilocks and the Three Bears · read along and retell",source:"British Council LearnEnglish Kids"},
   "ela-writing":{id:"IVU8AvBScvA",title:"Writing instructions · model clear writing for an audience",source:"BBC Teach"}
  },
