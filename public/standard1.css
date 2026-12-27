@@ -205,3 +205,12 @@
 .lesson-resources .inline-resource{margin:0}
 .video-link-card .inline-resource{margin-top:12px}
 @media(max-width:650px){.inline-resource-view iframe{height:360px}.curriculum-guide .inline-resource-view iframe{height:430px}}
+
+/* Trusted embedded learning providers */
+.inline-resource[data-provider="phet"] .inline-resource-view iframe,
+.inline-resource[data-provider="geogebra"] .inline-resource-view iframe,
+.inline-resource[data-provider="scratch"] .inline-resource-view iframe,
+.inline-resource[data-provider="learningapps"] .inline-resource-view iframe,
+.inline-resource[data-provider="readwritethink"] .inline-resource-view iframe{min-height:420px}
+.inline-resource[data-provider="youtube"] .inline-resource-view iframe{aspect-ratio:16/9;min-height:250px}
+@media(max-width:640px){.inline-resource[data-provider] .inline-resource-view iframe{min-height:340px}}
