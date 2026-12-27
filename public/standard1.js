@@ -13,7 +13,7 @@ const legacyELAMap={
  "ela-story-sequence":{codes:"9.2.4–9.2.5; 10.1.1; 10.2.1–10.2.3",objectives:["Sequence story events and predict what may happen using clues.","Identify setting, characters, problem, actions and resolution.","Retell a story in order using first, next and finally."]},
  "ela-word-families":{codes:"1.1.1; 6.2.4–6.2.5; 10.1.2; 10.2.5",objectives:["Hear and produce rhyming words and identify shared ending sounds.","Discriminate between familiar speech sounds and sound patterns.","Recite a short rhyme with a steady rhythm."]}
 };
-elaSubject?.lessons.forEach(lesson=>{const mapped=legacyELAMap[lesson.id];if(mapped)Object.assign(lesson,mapped,{udl:{access:["Listen to the lesson or read with a partner; use picture and word prompts."],response:["Answer orally, draw, point, arrange picture cards or write."],extend:"Create another example and explain your thinking."}});});
+elaSubject?.lessons.forEach(lesson=>{const mapped=legacyELAMap[lesson.id];if(mapped)Object.assign(lesson,mapped,{udl:{engagement:["Connect the task to a familiar experience and choose a topic or partner."],access:["Listen to the lesson or read with a partner; use picture and word prompts."],response:["Answer orally, draw, point, arrange picture cards or write."],extend:"Create another example and explain your thinking."}});});
 
 const $=s=>document.querySelector(s), KEY="tui_standard1_progress_v1";
 let progress={};try{progress=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
