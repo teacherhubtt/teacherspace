@@ -38,8 +38,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 
 function resolveResourceEmbed(item){
 if(!item?.url)return null;let u;try{u=new URL(String(item.url),location.href)}catch{return null}
-const host=u.hostname.toLowerCase(),path=u.pathname;
-const ytId=host==="youtu.be"?path.split("/").filter(Boolean)[0]:host.endsWith("youtube.com")?(u.searchParams.get("v")||(path.match(/\/(?:embed|shorts)\/([^/?]+)/)||[])[1]):null;
+const host=u.hostname.toLowerCase(),path=u.pathname;if(u.protocol!=="https:")return null;
+const ytId=host==="youtu.be"?path.split("/").filter(Boolean)[0]:["youtube.com","www.youtube.com","m.youtube.com","youtube-nocookie.com"].includes(host)?(u.searchParams.get("v")||(path.match(/\/(?:embed|shorts)\/([^/?]+)/)||[])[1]):null;
 if(ytId&&/^[A-Za-z0-9_-]{11}$/.test(ytId))return {src:"https://www.youtube-nocookie.com/embed/"+ytId+"?rel=0&cc_load_policy=1&playsinline=1",provider:"youtube",sandbox:"allow-scripts allow-same-origin allow-presentation",allow:"fullscreen; encrypted-media; picture-in-picture"};
 if(host==="phet.colorado.edu"){
 if(/^\/sims\/html\/[a-z0-9-]+\/(?:latest|[0-9.]+)\/[a-z0-9_-]+_all\.html$/i.test(path))return {src:u.href,provider:"phet",sandbox:"allow-scripts allow-same-origin allow-forms allow-pointer-lock allow-presentation",allow:"fullscreen; autoplay"};
