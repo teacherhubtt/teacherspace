@@ -65,7 +65,7 @@ export const standard1ELAEnrichment={
   "ela-verb-tenses":{id:"xFsYrTIndhI",title:"Present simple and present continuous",source:"BBC Learning English · teacher preview recommended"},
   "ela-prefixes-suffixes":{url:"https://home.oxfordowl.co.uk/phonics-videos/",title:"Oxford Owl phonics videos · word patterns and reading",source:"Oxford Owl"},
   "ela-parts-of-speech":{url:"https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-videos",title:"British Council grammar videos · words and sentence patterns",source:"British Council LearnEnglish Kids"},
-  "ela-compound-sentences":{id:"m8oedbwndlw",title:"Using capital letters correctly · build clear sentences",source:"BBC Teach"},
+  "ela-compound-sentences":{id:"V-oWOco1IyQ",title:"Conjunctions for children · join ideas with and and but",source:"La BiBlioTHeKa · Primary School"},
   "ela-writing-process":{id:"IVU8AvBScvA",title:"Writing instructions · plan, sequence and edit",source:"BBC Teach"},
   "ela-paragraph-structure":{id:"IVU8AvBScvA",title:"Writing instructions · organise ideas for a reader",source:"BBC Teach"},
   "ela-reflective-writing":{id:"UuNrP4Q_y9U",title:"Feelings are feelings · name and express feelings",source:"British Council LearnEnglish Kids"},
