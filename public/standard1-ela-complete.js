@@ -12,7 +12,7 @@ const make=(id,title,goal,codes,objectives,teach,example,task,q,opts,a,why,resou
  id,title,time:"20–25 min",goal,codes,objectives:Array.isArray(objectives)?objectives:objectives.split("; "),
  learn:[goal,"Use the model, picture or spoken example to explain your thinking.","Show what you know by speaking, pointing, drawing, arranging or writing."],
  teach,example,task,quiz:{q,opts,a,why},
- activity:{q:"Try it: show what you know",opts,correct:a,explain:why},
+ 
  resources,udl:{
   access:["Listen to the text read aloud or read it with a partner.","Use pictures, objects, gestures and a short worked example before working independently."],
   response:["Choose to answer orally, by pointing/dragging, drawing, recording audio or writing.","Use a word bank, sentence starter or extra thinking time when helpful."],
