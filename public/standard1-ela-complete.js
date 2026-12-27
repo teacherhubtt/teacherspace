@@ -14,6 +14,7 @@ const make=(id,title,goal,codes,objectives,teach,example,task,q,opts,a,why,resou
  teach,example,task,quiz:{q,opts,a,why},
  
  resources,udl:{
+  engagement:["Connect the lesson to a familiar Trinidad and Tobago place, person, story or experience.","Choose a topic, partner or resource that makes the task meaningful."],
   access:["Listen to the text read aloud or read it with a partner.","Use pictures, objects, gestures and a short worked example before working independently."],
   response:["Choose to answer orally, by pointing/dragging, drawing, recording audio or writing.","Use a word bank, sentence starter or extra thinking time when helpful."],
   extend:"Explain why your answer works, create another example or teach the strategy to a partner."
