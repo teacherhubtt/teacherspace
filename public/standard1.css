@@ -140,3 +140,30 @@
 .ela-course-map ul{padding-left:18px;margin:8px 0;font-size:11px;line-height:1.55;color:#536778}
 .ela-course-map p{font-size:11px;line-height:1.45;color:#536778;margin:7px 0}
 .ela-course-map a{font-size:11px;font-weight:800;color:#176f68;text-decoration:underline}
+
+
+/* Standard 1 ELA: module navigation, formative assessment and media alternatives */
+.ela-course-map{margin:0 0 16px;padding:16px;border-radius:16px;background:#eef7f4;border:1px solid #d8e9e2;color:#24465b}
+.ela-course-map>strong{display:block;font-size:15px;font-weight:900}
+.ela-course-map>p{font-size:12px;line-height:1.55;color:#536778}
+.ela-module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:13px 0}
+.ela-module-card{padding:13px;border:1px solid #d9e8e2;background:#fff;border-radius:12px;min-width:0}
+.ela-module-card>strong{display:block;font-size:12px;line-height:1.35;color:#183e52}
+.ela-module-card p{font-size:11px;line-height:1.5;color:#5c6d79}
+.ela-module-card small{display:block;font-size:10px;line-height:1.45;color:#668078;margin:8px 0}
+.ela-module-card button,.ela-course-check{border:0;border-radius:9px;background:#176f68;color:#fff;padding:9px 12px;font:800 11px var(--body);cursor:pointer}
+.ela-course-check{background:#203d57}
+.ela-practice-box{display:grid;gap:12px}
+.ela-practice-question,.ela-assessment-item{padding:13px;border:1px solid #e1e8e7;border-radius:12px;background:#fff;margin:10px 0}
+.ela-practice-question>strong,.ela-assessment-item>strong{display:block;font-size:14px;line-height:1.45;margin-bottom:10px}
+.ela-practice-options{display:grid;grid-template-columns:1fr;gap:7px}
+.ela-practice-option,.ela-assessment-option{width:100%;text-align:left}
+.ela-practice-note,.video-alternative{font-size:11px;color:#637788;line-height:1.5}
+.ela-assessment-progress{font-size:12px;font-weight:900;color:#176f68;padding:8px 0}
+.ela-assessment-result{font-weight:900;color:#176f68;padding:12px;background:#eef7f4;border-radius:10px}
+.video-link-card{padding:14px;border:1px solid #dce8e6;border-radius:13px;background:#fff}
+.video-link-card a{display:inline-block;margin-top:8px;color:#176f68;font-weight:900}
+.quiz-option.correct-answer{border-color:#27865d!important;background:#e7f6ed!important}
+.quiz-option.incorrect-answer{border-color:#d88b65!important;background:#fff1e9!important}
+.ela-module-card button:focus-visible,.ela-course-check:focus-visible,.ela-practice-option:focus-visible,.ela-assessment-option:focus-visible{outline:3px solid #ed9b51;outline-offset:3px}
+@media(max-width:640px){.ela-module-grid{grid-template-columns:1fr}.ela-course-map{padding:12px}.ela-module-card{padding:12px}}
