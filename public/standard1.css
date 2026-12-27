@@ -167,3 +167,5 @@
 .quiz-option.incorrect-answer{border-color:#d88b65!important;background:#fff1e9!important}
 .ela-module-card button:focus-visible,.ela-course-check:focus-visible,.ela-practice-option:focus-visible,.ela-assessment-option:focus-visible{outline:3px solid #ed9b51;outline-offset:3px}
 @media(max-width:640px){.ela-module-grid{grid-template-columns:1fr}.ela-course-map{padding:12px}.ela-module-card{padding:12px}}
+
+.ela-retry-button{margin:8px 0;padding:8px 12px;border:1px solid #8cb9ae;border-radius:9px;background:#f0f8f5;color:#176f68;font:800 11px var(--body);cursor:pointer}.ela-retry-button:focus-visible{outline:3px solid #ed9b51;outline-offset:3px}
