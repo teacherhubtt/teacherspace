@@ -1,5 +1,5 @@
 // Lesson-level media, practice and unit assessment map for Standard 1 ELA.
-// Curated video references are selected for the stated learning focus; external tools open in a new tab.
+// Curated video references and interactive tools are presented inside the lesson page.
 export const standard1ELAEnrichment={
  units:[
   {id:"oral",title:"Module 1 · Oral communication and language awareness",summary:"Listen actively, interpret messages, communicate respectfully, use non-verbal cues and build confidence across English Creole and Standard English contexts.",lessonIds:["ela-listening-sounds","ela-listening-strategies","ela-nonverbal-communication","ela-courtesies","ela-creole-standard-english","ela-pronunciation-enunciation","ela-expressive-performance","ela-listen-talk"],outcomes:["Outcomes 1–5","Content and skills 1.1–5.3"],check:[
@@ -60,7 +60,7 @@ export const standard1ELAEnrichment={
   "ela-poetry-sound-patterns":{id:"2BSG2QRj_4M",title:"How to write fun poetry · rhyme, sound and rhythm",source:"BBC Teach"},
   "ela-literary-devices":{id:"2BSG2QRj_4M",title:"How to write fun poetry · onomatopoeia and sound devices",source:"BBC Teach"},
   "ela-handwriting":{url:"https://home.oxfordowl.co.uk/english/primary-handwriting/",title:"Oxford Owl handwriting videos · pencil grip and letter formation",source:"Oxford Owl"},
-  "ela-capitalisation-punctuation":{id:"pVfGeY8_8vw",title:"Putting punctuation in a paragraph",source:"BBC Teach"},
+  "ela-capitalisation-punctuation":{url:"https://www.bbc.com/teach/supermovers/articles/zrksqp3",title:"KS1 English: punctuation with Karim and Hacker",source:"BBC Teach"},
   "ela-subject-verb-agreement":{url:"https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-videos",title:"British Council grammar videos · grammar in context",source:"British Council LearnEnglish Kids"},
   "ela-verb-tenses":{id:"xFsYrTIndhI",title:"Present simple and present continuous",source:"BBC Learning English · teacher preview recommended"},
   "ela-prefixes-suffixes":{url:"https://home.oxfordowl.co.uk/phonics-videos/",title:"Oxford Owl phonics videos · word patterns and reading",source:"Oxford Owl"},
