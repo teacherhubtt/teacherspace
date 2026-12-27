@@ -6,6 +6,15 @@ standard1Subjects.forEach(subject=>{subject.lessons.push(...(standard1Extensions
 const elaSubject=standard1Subjects.find(subject=>subject.id==="ela");
 if(elaSubject){elaSubject.lessons.push(...standard1ELAComplete);elaSubject.strands=standard1ELASummary.strands;elaSubject.outcomes=standard1ELASummary.coverage;elaSubject.intro=standard1ELASummary.note;}
 Object.assign(lessonResources,standard1ELAResources);
+const legacyELAMap={
+ "ela-listen-talk":{codes:"1.1.1–1.3.4; 2.3.1–2.3.3",objectives:["Listen appreciatively and distinguish between familiar sounds and messages.","Create mental images and connect spoken ideas to personal experiences.","Take turns, retell a familiar event and speak clearly to a familiar audience."]},
+ "ela-reading":{codes:"6.1.1–6.2.12; 8.1.1–8.2.8; 9.1.1–9.2.14",objectives:["Use letter-sound knowledge, phonics and word clues to read familiar words.","Use pictures, titles and text details to predict and understand a text.","Retell key events and describe a character's feelings using clues."]},
+ "ela-writing":{codes:"11.1–11.3; 12.1–12.3; 13.1–13.3",objectives:["Write words and complete sentences legibly, with appropriate spacing.","Use capital letters and appropriate sentence-ending punctuation.","Identify the subject and verb and check that they agree."]},
+ "ela-story-sequence":{codes:"9.2.4–9.2.5; 10.1.1; 10.2.1–10.2.3",objectives:["Sequence story events and predict what may happen using clues.","Identify setting, characters, problem, actions and resolution.","Retell a story in order using first, next and finally."]},
+ "ela-word-families":{codes:"1.1.1; 6.2.4–6.2.5; 10.1.2; 10.2.5",objectives:["Hear and produce rhyming words and identify shared ending sounds.","Discriminate between familiar speech sounds and sound patterns.","Recite a short rhyme with a steady rhythm."]}
+};
+elaSubject?.lessons.forEach(lesson=>{const mapped=legacyELAMap[lesson.id];if(mapped)Object.assign(lesson,mapped,{udl:{access:["Listen to the lesson or read with a partner; use picture and word prompts."],response:["Answer orally, draw, point, arrange picture cards or write."],extend:"Create another example and explain your thinking."}});});
+
 const $=s=>document.querySelector(s), KEY="tui_standard1_progress_v1";
 let progress={};try{progress=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 let activeSubject=null,activeLesson=null,quizAnswered=false,counterA=4,counterB=3;
