@@ -106,6 +106,7 @@ function wireELAPractice(){
   group.querySelectorAll("button").forEach(item=>{item.disabled=true;if(item.dataset.correct==="true")item.classList.add("correct-answer");});
   if(!good)button.classList.add("incorrect-answer");
   group.querySelector(".quiz-feedback").textContent=(good?"🌟 Correct. ":"💛 Good try. ")+button.dataset.why;
+  const retry=document.createElement("button");retry.type="button";retry.className="ela-retry-button";retry.textContent="Try this question again";retry.addEventListener("click",()=>{group.dataset.answered="false";group.querySelectorAll("button.ela-practice-option").forEach(item=>{item.disabled=false;item.classList.remove("correct-answer","incorrect-answer");});group.querySelector(".quiz-feedback").textContent="Try again and use the explanation to help you.";retry.remove();});group.appendChild(retry);
  }));
 }
 function renderELAAssessment(questions,title){
@@ -118,7 +119,7 @@ function renderELAAssessment(questions,title){
   if(!good)button.classList.add("incorrect-answer");
   group.querySelector(".quiz-feedback").textContent=(good?"🌟 Correct. ":"💛 Review this idea. ")+button.dataset.why;
   $("#ela-assessment-progress").textContent=answered+" of "+questions.length+" answered";
-  if(answered===questions.length)$("#ela-assessment-result").textContent="You scored "+score+" out of "+questions.length+". Review any explanations, revisit the lessons and try again when ready.";
+  if(answered===questions.length){$("#ela-assessment-result").textContent="You scored "+score+" out of "+questions.length+". Review any explanations, revisit the lessons and try again when ready.";const retry=document.createElement("button");retry.type="button";retry.className="ela-retry-button";retry.textContent="Retake this assessment";retry.addEventListener("click",()=>renderELAAssessment(questions,title));$("#ela-assessment-result").after(retry);}
  }));
  $("#back-ela-modules").addEventListener("click",()=>{openSubject("ela");$("#lesson-content").innerHTML="<p class='lesson-placeholder'>Choose a lesson or module assessment to continue learning.</p>";});
 }
