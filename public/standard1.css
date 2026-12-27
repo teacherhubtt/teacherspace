@@ -128,7 +128,7 @@
 .curriculum-objectives li,.udl-panel li{margin:7px 0;line-height:1.55;color:#34495b}
 .objective-codes{font-size:13px;font-weight:800;color:#39756c}
 .udl-panel{background:#fff9ed;border-color:#f0e3c9}
-.udl-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:14px 0}
+.udl-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
 .udl-columns>div{padding:14px;background:#fff;border:1px solid #eee4d3;border-radius:13px}
 .udl-columns strong{color:#24465b}
 .udl-panel>p{line-height:1.6;color:#405467}
