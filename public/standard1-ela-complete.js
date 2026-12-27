@@ -9,7 +9,7 @@ const R={
  media:[{type:"Explore",title:"Common Sense Education media literacy",description:"Teacher guidance for age-appropriate conversations about media messages and safe use.",url:"https://www.commonsense.org/education/digital-citizenship"},{type:"Create",title:"Scratch",description:"With teacher support, make a simple story or animation using characters and sounds.",url:"https://scratch.mit.edu/"},{type:"Explore",title:"Ministry curriculum guide",description:"Refer to the official Standard 1 ELA outcomes and elaborations.",url:"https://www.moe.gov.tt/curriculum-guides/"}]
 };
 const make=(id,title,goal,codes,objectives,teach,example,task,q,opts,a,why,resources,extra={})=>({
- id,title,time:"20–25 min",goal,codes,objectives,
+ id,title,time:"20–25 min",goal,codes,objectives:Array.isArray(objectives)?objectives:objectives.split("; "),
  learn:[goal,"Use the model, picture or spoken example to explain your thinking.","Show what you know by speaking, pointing, drawing, arranging or writing."],
  teach,example,task,quiz:{q,opts,a,why},
  activity:{q:"Try it: show what you know",opts,correct:a,explain:why},
